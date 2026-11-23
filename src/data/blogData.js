@@ -1,5 +1,223 @@
 export const BLOG_POSTS = [
   {
+    id: 'form-b-fire-audit-electrical-checklist-mumbai-societies',
+    slug: 'form-b-fire-audit-electrical-checklist-mumbai-societies',
+    title: 'Form B Fire Audit: Electrical Checklist for Mumbai Housing Societies Before January',
+    metaTitle: 'Form B Fire Audit Electrical Checklist | R K Electricals',
+    metaDescription: 'Form B is due every January and July. Use this electrical checklist for meter rooms, cable shafts, fire pump panels and emergency lights in your Mumbai society.',
+    category: 'Society AMC',
+    publishDate: 'November 23, 2026',
+    readTime: '6 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Maharashtra societies must submit a Form B fire safety certificate every January and July. Many of the problems that hold it up are electrical, and December is the right time to find and fix them.',
+    coverImage: 'https://rkelectricals.online/images/society_panel.png',
+    keywords: [
+      'Form B fire audit Mumbai society',
+      'Form B electrical checklist',
+      'housing society fire safety Mumbai',
+      'meter room fire safety Borivali',
+      'fire pump panel maintenance society'
+    ],
+    keyTakeaways: [
+      'Form B must be issued by a licensed fire agency and submitted twice a year, in January and July.',
+      'The January certificate covers maintenance from 1 July to 31 December of the previous year.',
+      'Meter rooms, cable shafts, fire pump panels and emergency lighting are the main electrical areas to check.',
+      'Fixing electrical faults in December leaves time for your licensed agency to inspect and certify in January.'
+    ],
+    content: [
+      {
+        heading: 'What Form B Is and Who Needs It',
+        text: 'Under the Maharashtra Fire Prevention and Life Safety Measures Act, 2006, the owner or occupier of a covered building must submit a certificate twice a year, in January and July, confirming that its fire safety systems are maintained in working order. This certificate, known as Form B, is issued by an agency licensed by the Maharashtra Fire Services. In a housing society, the managing committee normally arranges it. An electrical contractor can prepare the installation, but the certificate itself must come from a licensed agency.'
+      },
+      {
+        heading: 'Why Electrical Work Comes First',
+        text: 'Fire pumps, alarm panels, smoke detectors, emergency lights and lift controls all depend on the building\'s electrical system. If a pump starter has failed or an alarm panel battery is dead, the fire system cannot be shown to work. Electrical faults are also a common cause of building fires, so a neglected meter room or cable shaft is both a compliance problem and a real danger.'
+      },
+      {
+        heading: '1. Meter Room and Main Panels',
+        text: 'Keep the meter room locked, dry, ventilated and completely free of stored items such as paint, furniture or scrap. Look for discoloured terminals, burnt smells, exposed cable joints, missing covers and water seepage. Have connections tightened and check the load balance across all three phases. A thermal scan can reveal hot joints that look normal to the eye.'
+      },
+      {
+        heading: '2. Cable Shafts and Common Areas',
+        text: 'Electrical shafts must not be used as storage, and their doors should close properly. Openings where cables pass between floors should be sealed with suitable fire-stopping material so that fire and smoke cannot travel up the building through the shaft. Replace damaged cables, remove abandoned temporary wiring and tidy loose internet and TV cables running through the same space.'
+      },
+      {
+        heading: '3. Fire Pump Panel and Power Supply',
+        text: 'Test the main, jockey and any standby fire pumps from their control panel. Check that the starter, indicator lamps, auto-start function and cable connections all work, and that the panel selector is left in the correct mode after testing. Confirm that the fire pump supply cannot be cut off by mistake when other common-area loads are switched off. If the building has a generator, test it on load.'
+      },
+      {
+        heading: '4. Alarm Panel, Emergency Lights and Earthing',
+        text: 'Check that the fire alarm panel shows no faults and that its backup batteries still hold charge. Switch off the normal supply to confirm that staircase and exit lights work on backup. Test the earthing pits for the main panels, pumps and lift machinery, and record the values. Keep a dated log of these checks, because it makes the licensed agency\'s inspection much easier.'
+      },
+      {
+        heading: 'A Simple Timeline for Your Committee',
+        text: 'In early December, arrange an electrical inspection and get a written list of defects. Use the middle of the month to approve and complete repairs. In late December, run a full test of pumps, alarms and emergency lighting. Then have your licensed fire agency inspect the building so the certificate can be issued and submitted in January. Your local fire station can confirm the current submission process.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'How often does a Mumbai housing society need Form B?',
+        answer: 'Twice a year, in January and July. The January certificate covers 1 July to 31 December of the previous year, and the July certificate covers 1 January to 30 June of the current year.'
+      },
+      {
+        question: 'Can an electrician issue Form B?',
+        answer: 'No. Form B must be issued by an agency licensed by the Maharashtra Fire Services. An electrician can inspect and repair the electrical installation so that the building is ready for the agency\'s inspection.'
+      },
+      {
+        question: 'What happens if a society does not submit Form B?',
+        answer: 'Non-compliance can lead to notices and penalties under the Maharashtra Fire Prevention and Life Safety Measures Act, 2006. More importantly, it can mean the fire systems have not been checked and may not work in an emergency.'
+      },
+      {
+        question: 'Can R K Electricals help our society prepare?',
+        answer: 'Yes. We can inspect and repair meter rooms, pump room electrics, lift panels, common lighting and earthing pits in Borivali, Kandivali, Dahisar and Malad. Your licensed fire agency will still need to issue the Form B certificate.'
+      }
+    ]
+  },
+  {
+    id: 'surge-protection-voltage-fluctuation-guide-mumbai-homes',
+    slug: 'surge-protection-voltage-fluctuation-guide-mumbai-homes',
+    title: 'Surge Protection for Mumbai Homes: SPD vs Stabilizer vs Voltage Protector',
+    metaTitle: 'Home Surge Protection Guide Mumbai | R K Electricals',
+    metaDescription: 'Spikes, low voltage and loose neutrals damage appliances in different ways. Learn when your Mumbai home needs an SPD, a stabilizer or a voltage protector.',
+    category: 'Safety & Audits',
+    publishDate: 'November 23, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'A surge protector will not solve every voltage problem. Here is how spikes, sustained high or low voltage and neutral faults differ, and which device protects your TV, AC and fridge from each one.',
+    coverImage: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1000&q=80',
+    keywords: [
+      'surge protection device for home Mumbai',
+      'SPD in distribution board',
+      'voltage fluctuation solution home',
+      'stabilizer vs surge protector',
+      'appliance damage high voltage Borivali'
+    ],
+    keyTakeaways: [
+      'An SPD handles very short voltage spikes. It does not correct sustained high or low voltage.',
+      'A stabilizer keeps voltage within a usable range for a connected appliance.',
+      'A voltage protector disconnects the supply when voltage stays outside a safe range, including during many neutral faults.',
+      'An SPD needs good earthing to work, so test the earthing before installing one.'
+    ],
+    content: [
+      {
+        heading: 'Not All Voltage Problems Are the Same',
+        text: 'People often call every electrical fault a "surge", but appliances are damaged in different ways. A spike lasts only a fraction of a second and may come from lightning or heavy equipment switching nearby. Low or high voltage can continue for minutes or hours. A loose or broken neutral can push some flats towards 400V while others drop far below normal. Each problem needs a different kind of protection.'
+      },
+      {
+        heading: 'What a Surge Protection Device (SPD) Does',
+        text: 'An SPD diverts a brief voltage spike safely to earth before it reaches your appliances. For most homes, a Type 2 SPD fitted in the distribution board protects the whole flat. Expensive electronics can get a second layer from a good plug-in surge protector. SPDs wear out as they absorb surges, so choose one with a status indicator and check it from time to time. It must be wired with short connections, suitable backup protection and a sound earth, following the manufacturer\'s instructions.'
+      },
+      {
+        heading: 'What a Voltage Stabilizer Does',
+        text: 'A stabilizer raises low voltage and lowers high voltage so that a connected appliance stays within its working range. It is useful where supply voltage regularly drifts. Many modern inverter ACs and refrigerators have a wide built-in operating range and may not need one, so check the model\'s specifications first. A stabilizer protects only what is connected to it, and it is not a replacement for an SPD.'
+      },
+      {
+        heading: 'What a Voltage Protector Does',
+        text: 'A voltage protector, also called an over/under voltage relay, monitors the supply and disconnects your flat when voltage goes outside a set range. It reconnects after the supply returns to normal. This is the most relevant protection against a neutral failure, when voltage can stay dangerously high for long enough to destroy several appliances at once. An SPD is not designed to absorb that kind of sustained overvoltage.'
+      },
+      {
+        heading: 'Which Protection Does Your Flat Need?',
+        text: 'A practical setup for many Mumbai flats is a Type 2 SPD and a voltage protector in the distribution board, along with the MCBs and RCCB that should already be there. Add a stabilizer only for an appliance that needs one, or if your voltage is regularly unstable. If several appliances fail together, or lights suddenly become very bright or dim, switch off the main supply and call an electrician. That pattern can point to a neutral fault.'
+      },
+      {
+        heading: 'Fix the Cause as Well',
+        text: 'Protective devices should not hide a wiring problem. Loose neutral terminals, weak earthing, overloaded phases and old meter-room connections can all cause repeated voltage trouble. If neighbours are facing the same problem, ask the society to have the common panels checked. If the fault is on the incoming supply, report it to your electricity distributor.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Is an SPD necessary for a flat in Mumbai?',
+        answer: 'It is a worthwhile safeguard if you own expensive electronics, inverter ACs or smart appliances. It works best when combined with sound earthing and a voltage protector, since an SPD alone does not cover sustained high voltage.'
+      },
+      {
+        question: 'Does an RCCB protect appliances from voltage surges?',
+        answer: 'No. An RCCB detects earth leakage to help protect people from electric shock. An MCB protects against overload and short circuit. Neither is designed to stop a voltage spike.'
+      },
+      {
+        question: 'Do inverter ACs need a stabilizer?',
+        answer: 'Many do not, because they are designed for a wide voltage range. Check the operating range for your model and compare it with the voltage at your home. A stabilizer may still be useful where the supply often falls outside that range.'
+      },
+      {
+        question: 'Why did several appliances fail at the same time?',
+        answer: 'A common cause is a loose or broken neutral, which can send very high voltage to some circuits. Switch off the main supply and have the wiring and supply connection checked before using your appliances again.'
+      }
+    ]
+  },
+  {
+    id: 'modular-kitchen-electrical-planning-guide-mumbai',
+    slug: 'modular-kitchen-electrical-planning-guide-mumbai',
+    title: 'Modular Kitchen Electrical Planning: Sockets, Circuits & Load Guide for Mumbai Flats',
+    metaTitle: 'Modular Kitchen Electrical Planning Guide | R K Electricals',
+    metaDescription: 'Planning a modular kitchen in Mumbai? Get sockets, appliance circuits, wire sizes, chimney points and under-cabinet lighting right before the carpenter starts.',
+    category: 'Design & Lighting',
+    publishDate: 'November 23, 2026',
+    readTime: '6 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Once a modular kitchen is installed, moving a socket can mean removing cabinets and tiles. Plan your appliances, circuits and points first, so the electrical work fits the design the first time.',
+    coverImage: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1000&q=80',
+    keywords: [
+      'modular kitchen electrical planning',
+      'kitchen socket layout Mumbai',
+      'kitchen wiring for induction and oven',
+      'modular kitchen electrician Borivali',
+      'under cabinet lighting wiring'
+    ],
+    keyTakeaways: [
+      'Finalise your appliance list before the carpenter makes the cabinet drawings.',
+      'High-power appliances need correctly rated sockets and, in many cases, dedicated circuits.',
+      'Keep sockets away from the sink and hob, and make sure built-in appliances can be switched off easily.',
+      'Check your flat\'s sanctioned load and distribution board before adding heavy kitchen appliances.'
+    ],
+    content: [
+      {
+        heading: 'Plan the Electrical Work Before the Cabinets',
+        text: 'The most common modular kitchen mistake is treating electrical work as a finishing job. Cabinet drawings decide where the fridge, chimney, oven and counter appliances will sit, and the wiring must reach those exact positions before tiling. Sit down with your designer and electrician together, using the final drawings and a complete appliance list. It is much cheaper to move a point on paper than through a finished backsplash.'
+      },
+      {
+        heading: '1. List Every Appliance and Its Load',
+        text: 'Note the wattage from each appliance\'s specification sheet. As a rough guide, an induction cooktop may use around 2,000W per zone, an oven or OTG 1,500 to 3,000W, a microwave 1,200 to 2,500W and a dishwasher 1,500 to 2,200W. A chimney, fridge and water purifier use much less, but they need permanent, reachable points. Include appliances you may buy in the next few years, because adding a circuit later is disruptive.'
+      },
+      {
+        heading: '2. Give Heavy Appliances Their Own Circuits',
+        text: 'Ovens, built-in induction hobs, dishwashers and instant geysers should not share a light-duty socket circuit. A 16A circuit is commonly wired with 2.5 sq mm copper, while larger loads may need 4 sq mm or more. Your electrician should size the wire and MCB from the actual appliance rating and cable length. Multi-zone built-in hobs can draw much more than a standard socket can supply, so follow the manufacturer\'s connection instructions.'
+      },
+      {
+        heading: '3. Place Sockets Where You Will Use Them',
+        text: 'Plan counter sockets above the backsplash line at the places where you will actually use a mixer, kettle or toaster. Avoid positions directly behind the sink or next to the hob, where water and heat can reach them. Use dedicated points for the fridge, purifier and chimney. A built-in appliance should still have an accessible switch or isolator, so you do not have to pull it out of the cabinet to turn it off.'
+      },
+      {
+        heading: '4. Lighting That Works on the Counter',
+        text: 'A single ceiling light casts your shadow onto the counter as you work. Add under-cabinet LED strips or profile lights for task lighting, with the driver placed where it can be reached and replaced later. Neutral white, around 4000K, works well for food preparation. Wire the task lights on a separate switch from the general lighting. For a wet, greasy area, choose fittings suited to the location.'
+      },
+      {
+        heading: '5. Safety, Load and the Distribution Board',
+        text: 'Kitchen circuits should be protected by correctly rated MCBs and a 30mA RCCB, with a tested earth at every socket. Keep wiring clear of gas pipes and hot surfaces. Before adding several heavy appliances, check whether the flat\'s sanctioned load and distribution board can take them. Older flats may need a board upgrade, a load enhancement or partial rewiring, and this is easiest to do while the kitchen is already open.'
+      },
+      {
+        heading: 'Before the Walls Are Closed',
+        text: 'Photograph every conduit route before tiling so that nobody drills through it later. Label the new circuits in the distribution board, then test each point for correct polarity, earthing and RCCB operation. Keep the wiring photos with your renovation documents, since they will be useful for any future repair.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'How many sockets does a modular kitchen need?',
+        answer: 'It depends on the layout and appliances, but most kitchens need dedicated points for the fridge, chimney, purifier and any built-in appliances, plus at least three or four counter sockets. Plan from your appliance list instead of a fixed number.'
+      },
+      {
+        question: 'Can I run an induction cooktop from a normal socket?',
+        answer: 'A portable induction cooktop should use a properly rated 16A socket, not a light-duty socket or an extension board. A built-in multi-zone hob may need a dedicated circuit and a fixed connection, so check its installation manual.'
+      },
+      {
+        question: 'Should the electrician or carpenter start first?',
+        answer: 'The electrician should mark and complete the first stage of wiring from the final cabinet drawings before tiling and cabinet installation. Sockets and fittings are finished after the cabinets are in place.'
+      },
+      {
+        question: 'Do you handle kitchen wiring during renovations in Borivali?',
+        answer: 'Yes. We handle wiring, points, lighting and distribution board work for renovations in Borivali, Kandivali, Dahisar and Malad, and can coordinate with your interior designer or carpenter.'
+      }
+    ]
+  },
+  {
     id: 'electrical-checklist-before-buying-resale-flat-mumbai',
     slug: 'electrical-checklist-before-buying-resale-flat-mumbai',
     title: 'Electrical Checklist Before Buying or Renting a Resale Flat in Mumbai',
