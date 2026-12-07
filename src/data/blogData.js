@@ -1,5 +1,215 @@
 export const BLOG_POSTS = [
   {
+    id: 'sparking-switchboard-burning-smell-what-to-do',
+    slug: 'sparking-switchboard-burning-smell-what-to-do',
+    title: 'Sparking Switchboard or Burning Smell at Home? What to Do Right Now',
+    metaTitle: 'Sparking Switchboard or Burning Smell? | R K Electricals',
+    metaDescription: 'A sparking socket, crackling switch or burning plastic smell is a warning sign. Learn what to do now, why your MCB may not trip, and how to prevent it.',
+    category: 'Safety & Audits',
+    publishDate: 'December 7, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Sparks, crackling sounds and a smell of burning plastic usually point to a loose or overheated connection. Here is how to make the situation safe, what usually causes it, and why it should not be ignored.',
+    coverImage: 'https://rkelectricals.online/images/work-3.jpg',
+    keywords: [
+      'switchboard sparking what to do',
+      'burning smell from socket',
+      'socket sparking when plugging in',
+      'emergency electrician Borivali',
+      'switch board burnt repair Mumbai'
+    ],
+    keyTakeaways: [
+      'Continuous sparking, crackling or a burning plastic smell is not normal. Switch off the supply at the distribution board.',
+      'Never use water on an electrical fire. If a fire is spreading, leave and call 101 or 112.',
+      'A loose connection can overheat without drawing extra current, so the MCB may not trip.',
+      'Do not reuse a melted or blackened socket. Have the board and wiring behind it checked.'
+    ],
+    content: [
+      {
+        heading: 'Is a Small Spark Ever Normal?',
+        text: 'A tiny, instant flash inside a socket as you plug in or switch on a heavy appliance can happen, because current starts to flow at that moment. It should not repeat, and nothing should be heard or smelled afterwards. Sparks that keep coming, a buzzing or crackling sound, a socket that feels hot, brown or black marks, or a smell of burning plastic all mean something is overheating.'
+      },
+      {
+        heading: 'What to Do Immediately',
+        text: 'Do not touch the socket, plug or switchboard if it is smoking, melted or still sparking. Go to the distribution board and switch off the MCB for that circuit, or the main switch if you are not sure which circuit it is. Keep children away from the area. If there are flames, do not use water. Use a CO2 or dry powder extinguisher only if the fire is small and you can do so safely. If it spreads, leave the flat and call the fire brigade on 101 or the emergency number 112.'
+      },
+      {
+        heading: 'Why the MCB Did Not Trip',
+        text: 'Many people assume the MCB will protect them from every electrical fault. An MCB trips on overload or short circuit, when too much current flows. A loose terminal behaves differently. The connection itself heats up and can melt the plastic around it while the current stays within the MCB rating. This is why overheating sockets and switchboards need to be found and repaired, not just reset.'
+      },
+      {
+        heading: 'Common Causes in Mumbai Homes',
+        text: 'The most frequent causes are loose screws at switch or socket terminals, worn-out switches whose contacts have weakened, and heavy appliances such as heaters, irons or geysers running from 6A sockets that are not rated for them. Cheap multi-plugs and extension boards, joints between old aluminium and new copper wires, and moisture from seepage are other common culprits. In older buildings, wiring that has aged behind the board may also be part of the problem.'
+      },
+      {
+        heading: 'Getting It Repaired Properly',
+        text: 'An electrician should replace the damaged switch or socket, check the wire ends behind it, and cut back any wire whose insulation has hardened or blackened. They should also check that the circuit, MCB and socket are rated for the appliance being used. If several boards show heat damage, an inspection of the distribution board and wiring is worthwhile, because the same cause may affect other points too.'
+      },
+      {
+        heading: 'How to Prevent It',
+        text: 'Use 16A sockets for heavy appliances and avoid running them from extension boards. Replace switches that feel loose, crackle or get warm. Do not overload a single socket with adapters. Ask your electrician to tighten connections in the distribution board during routine maintenance. If your flat has not been checked in many years, a thermal scan can spot hot connections before they cause damage.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Is it safe to use a socket after it sparked once?',
+        answer: 'A single tiny spark when plugging in is not unusual. If the spark was large or repeated, or if you notice any smell, heat, sound or discolouration, stop using that socket and have it checked.'
+      },
+      {
+        question: 'What should I do if I smell burning plastic but cannot find the source?',
+        answer: 'Switch off the main supply at the distribution board, then check switchboards, plugs and extension boards for heat or discolouration. Call an electrician before switching the supply back on.'
+      },
+      {
+        question: 'Can I fix a burnt switchboard myself?',
+        answer: 'It is not recommended. The visible damage is often only part of the problem, and the wires behind the board may also be damaged. A licensed electrician can make the repair safely and find the cause.'
+      },
+      {
+        question: 'Do you attend to sparking and burnt switchboards in Borivali?',
+        answer: 'Yes. We repair burnt sockets, switchboards and loose connections in Borivali, Kandivali, Dahisar and Malad, and check the circuit so the problem does not come back.'
+      }
+    ]
+  },
+  {
+    id: 'ac-installation-electrical-requirements-mumbai-flats',
+    slug: 'ac-installation-electrical-requirements-mumbai-flats',
+    title: 'Getting Your Flat Ready for a New AC: Wiring, MCB, Earthing & Load Checklist',
+    metaTitle: 'AC Wiring & Electrical Requirements Mumbai | R K Electricals',
+    metaDescription: 'Before installing a new AC in your Mumbai flat, check the wiring, MCB, socket, earthing and sanctioned load. A practical checklist to do before the summer rush.',
+    category: 'Residential Wiring',
+    publishDate: 'December 7, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'The AC installer fits the unit, but the electrical point behind it is your responsibility. Here is what an AC point needs, and why winter is the best time to get it ready.',
+    coverImage: 'https://rkelectricals.online/images/work-4.jpg',
+    keywords: [
+      'AC point wiring Mumbai',
+      'wire size for 1.5 ton AC',
+      'AC MCB rating',
+      'electrical requirements for AC installation',
+      'new AC point electrician Borivali'
+    ],
+    keyTakeaways: [
+      'Each AC should have its own circuit from the distribution board, not a shared light or socket circuit.',
+      'Wire and MCB size depend on the AC model\'s rating and the cable length, so check the installation manual.',
+      'Every AC point needs a tested earth connection and a 16A socket or a suitable isolator.',
+      'Check that your sanctioned load can handle another AC before you buy one.'
+    ],
+    content: [
+      {
+        heading: 'Why Plan the AC Point Before Summer',
+        text: 'Most Mumbai households buy ACs between March and May, which is also when electricians and AC installers are busiest. Running a new circuit can mean chasing walls, repainting and waiting for a free slot. Doing the electrical work in the cooler months means the point is ready when the AC arrives, and the installer only has to mount the unit and connect it.'
+      },
+      {
+        heading: '1. A Dedicated Circuit From the Board',
+        text: 'An AC is one of the largest loads in a home, and its compressor draws a high current for a moment when it starts. It should have its own circuit and MCB in the distribution board. Sharing a circuit with room sockets or lights leads to tripping, and the extra heat can damage switches along the way. With two or more ACs, each should normally get its own circuit.'
+      },
+      {
+        heading: '2. Correct Wire and MCB Size',
+        text: 'As a rough guide, many electricians use 2.5 sq mm copper wire for a 1 to 1.5 ton AC and 4 sq mm for larger units or long cable runs. The exact choice depends on the model\'s rated current, the length of the run and the installation conditions, so always check the manufacturer\'s installation manual. The MCB must match the wire and the AC. Fitting a larger MCB to stop tripping is dangerous, because the wire is no longer protected.'
+      },
+      {
+        heading: '3. Socket, Isolator and Earthing',
+        text: 'Use a good-quality 16A socket or a double-pole isolator near the indoor unit, so the AC can be switched off completely for servicing. Do not use a 6A socket, an adapter or an extension board. The point must have a proper earth wire, and the earth connection should be tested. Both inverter and non-inverter ACs rely on a sound earth for safety.'
+      },
+      {
+        heading: '4. Sanctioned Load and the Distribution Board',
+        text: 'Check the sanctioned load on your electricity bill. Adding an AC to a flat that already runs a geyser, an induction cooktop and other ACs may exceed it, which can lead to tripping or a load enhancement request to your electricity distributor. Look at the distribution board as well. If it has no spare slots, an old fuse-type board or no RCCB, it may need an upgrade first.'
+      },
+      {
+        heading: '5. Plan the Route and the Outdoor Unit',
+        text: 'Decide the indoor and outdoor unit positions with the installer before any wiring is done. Plan the route for the AC point, the copper pipes, the interconnecting cable and the drain pipe so that they are hidden neatly and the drain slopes outward. For a concealed setup, have the electrician and installer agree on sleeve positions before plastering, so nobody has to break the wall later.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'What wire size do I need for a 1.5 ton AC?',
+        answer: '2.5 sq mm copper wire is commonly used for a 1.5 ton AC on a short run, but the right size depends on the model\'s rated current and the cable length. Check the installation manual and have a licensed electrician confirm it.'
+      },
+      {
+        question: 'Can I run my AC from a normal socket?',
+        answer: 'No. A regular 6A socket and light-duty wiring are not rated for an AC. Use a dedicated circuit with a 16A socket or an isolator that suits the AC\'s rating.'
+      },
+      {
+        question: 'Why does my MCB trip when the AC starts?',
+        answer: 'Common reasons are a shared or overloaded circuit, an MCB that does not match the AC, a loose connection or a fault in the AC itself. Have the circuit checked rather than fitting a higher-rated MCB.'
+      },
+      {
+        question: 'Do you install AC points in Borivali and Kandivali?',
+        answer: 'Yes. We run dedicated AC circuits, fit sockets or isolators, test earthing and upgrade distribution boards in Borivali, Kandivali, Dahisar and Malad. The AC itself is installed by your AC dealer or installer.'
+      }
+    ]
+  },
+  {
+    id: 'society-water-pump-electrical-maintenance-mumbai',
+    slug: 'society-water-pump-electrical-maintenance-mumbai',
+    title: 'Housing Society Water Pump Problems: Starter, Protection & Maintenance Guide',
+    metaTitle: 'Society Water Pump Electrical Maintenance | R K Electricals',
+    metaDescription: 'Pump not starting, tripping or burning out? Learn how starters, phase failure and dry-run protection keep your Mumbai society\'s water pumps running.',
+    category: 'Society AMC',
+    publishDate: 'December 7, 2026',
+    readTime: '6 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'When the society pump stops, the whole building runs out of water. Most pump failures start in the electrical panel. Here is how the panel protects the motor, the warning signs, and the maintenance that prevents a burnt motor.',
+    coverImage: 'https://rkelectricals.online/images/hero_electric.png',
+    keywords: [
+      'society water pump not starting',
+      'pump starter panel maintenance',
+      'single phasing preventer pump',
+      'dry run protection for water pump',
+      'housing society pump electrician Borivali'
+    ],
+    keyTakeaways: [
+      'Most society pump failures begin with an electrical problem, not a mechanical one.',
+      'Overload, phase failure and dry-run protection prevent the most common causes of motor burnout.',
+      'A humming motor that does not start is a warning sign. Switch it off and have it checked.',
+      'Regular panel checks and alternating between pumps keep the standby pump ready.'
+    ],
+    content: [
+      {
+        heading: 'Why Pump Failures Start in the Panel',
+        text: 'A typical Mumbai society pumps water from an underground tank to an overhead tank, and taller buildings may also have booster or hydro-pneumatic pumps. These motors start and stop many times a day. Each start puts stress on the starter, cables and motor windings. When protection devices are missing, bypassed or badly set, a minor supply problem can burn out a motor that costs far more to rewind or replace than the panel parts that should have protected it.'
+      },
+      {
+        heading: '1. The Starter and Overload Relay',
+        text: 'Small motors are usually started with a direct-on-line (DOL) starter, while larger motors often use a star-delta starter to reduce the starting current. The overload relay inside the starter trips the motor if it draws too much current for too long. It must be set to suit the motor\'s rated current. A relay that is set too high, or that someone has bypassed to stop it tripping, gives the motor no real protection.'
+      },
+      {
+        heading: '2. Phase Failure and Single Phasing',
+        text: 'Most society pumps run on a three-phase supply. If one phase is lost because of a blown fuse, a loose connection or a supply fault, the motor may hum without starting, or keep running on two phases and overheat quickly. A phase failure relay, also called a single phasing preventer, switches the motor off when a phase is missing or badly unbalanced. It is one of the most cost-effective protections a society can install.'
+      },
+      {
+        heading: '3. Dry-Run Protection and Level Controllers',
+        text: 'A pump running with no water in the underground tank can damage its seal and impeller and overheat the motor. A dry-run protector or a water level controller with sensors in both tanks stops the pump when the lower tank is empty and when the overhead tank is full. Sensors in water corrode over time, so they should be cleaned and tested regularly. A sensor that fails can leave the pump running dry or prevent it from starting.'
+      },
+      {
+        heading: '4. Warning Signs to Watch For',
+        text: 'Ask the watchman or society staff to report a motor that hums but does not start, trips repeatedly, runs noticeably hotter than usual, or gives off a burning smell. Report blackened or pitted contacts in the starter, flickering indicator lamps, and water dripping onto the panel too. If the motor is humming without starting, switch it off immediately, because it can burn out within minutes.'
+      },
+      {
+        heading: '5. A Simple Maintenance Routine',
+        text: 'Keep the pump room dry and the panel raised above the floor, with cable entries sealed against moisture. During regular maintenance, tighten panel connections, inspect starter contacts, check the relay settings and measure the motor current against its rating. Test the motor insulation periodically and check the earthing of the panel and motor. Alternate between the main and standby pumps every week or two so that both stay in working order.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Why does our society pump hum but not start?',
+        answer: 'The most common reasons are a missing phase, a faulty starter or capacitor, a jammed pump or a damaged winding. Switch the motor off straight away to prevent burnout, and have an electrician check the supply and the panel.'
+      },
+      {
+        question: 'What is a single phasing preventer and do we need one?',
+        answer: 'It is a relay that switches off a three-phase motor when one phase fails or the supply is badly unbalanced. Most three-phase society pumps should have one, because running on two phases can burn a motor out quickly.'
+      },
+      {
+        question: 'How often should pump panels be checked?',
+        answer: 'A visual check by society staff every week and an electrician\'s inspection every month or quarter is a good routine. Many societies include pump panels in their electrical AMC.'
+      },
+      {
+        question: 'Does R K Electricals maintain society pump panels?',
+        answer: 'Yes. Pump room electrics are part of our housing society AMC in Borivali, Kandivali, Dahisar and Malad. We service starters, protection relays, level controllers and earthing.'
+      }
+    ]
+  },
+  {
     id: 'form-b-fire-audit-electrical-checklist-mumbai-societies',
     slug: 'form-b-fire-audit-electrical-checklist-mumbai-societies',
     title: 'Form B Fire Audit: Electrical Checklist for Mumbai Housing Societies Before January',
