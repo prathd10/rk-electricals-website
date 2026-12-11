@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom'
 import { useState } from 'react'
 import { ArrowLeft, Clock, Tag, User, ShieldCheck, ChevronDown, CheckCircle2, Share2, Phone, MessageCircle } from 'lucide-react'
-import { BLOG_POSTS } from '../data/blogData'
+import { BLOG_POSTS, absoluteImage } from '../data/blogData'
 import SEOHead from '../components/common/SEOHead'
 import WhatsAppIcon from '../components/ui/WhatsAppIcon'
 
@@ -79,7 +79,7 @@ export default function BlogPostPage() {
         "@type": "Article",
         "headline": post.title,
         "description": post.metaDescription,
-        "image": post.coverImage,
+        "image": absoluteImage(post.coverImage),
         "datePublished": post.publishDate,
         "dateModified": post.publishDate,
         "author": {
@@ -144,7 +144,7 @@ export default function BlogPostPage() {
         keywords={post.keywords.join(', ')}
         canonicalUrl={`https://rkelectricals.online/blogs/${post.slug}`}
         ogType="article"
-        ogImage={post.coverImage}
+        ogImage={absoluteImage(post.coverImage)}
         schema={articleSchema}
       />
 

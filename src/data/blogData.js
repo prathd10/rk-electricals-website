@@ -10,7 +10,7 @@ export const BLOG_POSTS = [
     readTime: '5 min read',
     author: 'R K Electricals Technical Team',
     summary: 'Even a mild tingle from a bathroom tap or the body of an appliance is a sign of current leakage. Here is what usually causes it, what to do straight away, and how to make your flat safe.',
-    coverImage: 'https://rkelectricals.online/images/work-1.jpg',
+    coverImage: '/images/work-1.jpg',
     keywords: [
       'getting shock from tap at home',
       'shock from washing machine body',
@@ -80,7 +80,7 @@ export const BLOG_POSTS = [
     readTime: '5 min read',
     author: 'R K Electricals Technical Team',
     summary: 'The distribution board is the control centre of your flat\'s electrical system. If yours still has old fuses, no RCCB or no space left, here is why an upgrade is one of the most useful safety improvements you can make.',
-    coverImage: 'https://rkelectricals.online/images/hero_electric.png',
+    coverImage: '/images/hero_electric.png',
     keywords: [
       'distribution board upgrade Mumbai',
       'replace fuse box with MCB',
@@ -150,7 +150,7 @@ export const BLOG_POSTS = [
     readTime: '5 min read',
     author: 'R K Electricals Technical Team',
     summary: 'Staircase, lobby, parking and compound lights are often the biggest item on a society\'s common electricity bill. Here is how to plan an LED retrofit with timers and sensors without compromising safety.',
-    coverImage: 'https://rkelectricals.online/images/work-2.jpg',
+    coverImage: '/images/work-2.jpg',
     keywords: [
       'society common area LED lighting',
       'reduce society electricity bill Mumbai',
@@ -220,7 +220,7 @@ export const BLOG_POSTS = [
     readTime: '5 min read',
     author: 'R K Electricals Technical Team',
     summary: 'Sparks, crackling sounds and a smell of burning plastic usually point to a loose or overheated connection. Here is how to make the situation safe, what usually causes it, and why it should not be ignored.',
-    coverImage: 'https://rkelectricals.online/images/work-3.jpg',
+    coverImage: '/images/work-3.jpg',
     keywords: [
       'switchboard sparking what to do',
       'burning smell from socket',
@@ -290,7 +290,7 @@ export const BLOG_POSTS = [
     readTime: '5 min read',
     author: 'R K Electricals Technical Team',
     summary: 'The AC installer fits the unit, but the electrical point behind it is your responsibility. Here is what an AC point needs, and why winter is the best time to get it ready.',
-    coverImage: 'https://rkelectricals.online/images/work-4.jpg',
+    coverImage: '/images/work-4.jpg',
     keywords: [
       'AC point wiring Mumbai',
       'wire size for 1.5 ton AC',
@@ -360,7 +360,7 @@ export const BLOG_POSTS = [
     readTime: '6 min read',
     author: 'R K Electricals Technical Team',
     summary: 'When the society pump stops, the whole building runs out of water. Most pump failures start in the electrical panel. Here is how the panel protects the motor, the warning signs, and the maintenance that prevents a burnt motor.',
-    coverImage: 'https://rkelectricals.online/images/hero_electric.png',
+    coverImage: '/images/hero_electric.png',
     keywords: [
       'society water pump not starting',
       'pump starter panel maintenance',
@@ -430,7 +430,7 @@ export const BLOG_POSTS = [
     readTime: '6 min read',
     author: 'R K Electricals Technical Team',
     summary: 'Maharashtra societies must submit a Form B fire safety certificate every January and July. Many of the problems that hold it up are electrical, and December is the right time to find and fix them.',
-    coverImage: 'https://rkelectricals.online/images/society_panel.png',
+    coverImage: '/images/society_panel.png',
     keywords: [
       'Form B fire audit Mumbai society',
       'Form B electrical checklist',
@@ -1664,3 +1664,7 @@ export const BLOG_POSTS = [
     ]
   }
 ]
+
+// Cover images on our own site are stored as /images/... so they load on any host
+// (the CSP only allows same-origin images). Search engines and link previews need full URLs.
+export const absoluteImage = src => (src && src.startsWith('/') ? `https://rkelectricals.online${src}` : src)

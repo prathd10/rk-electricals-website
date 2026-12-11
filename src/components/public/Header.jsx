@@ -2,14 +2,14 @@ import { useState, useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 
+// desktop: shown in the desktop bar. Everything is in the mobile menu and the footer.
 const NAV_LINKS = [
-  { name: 'Services', href: '/services' },
+  { name: 'Services', href: '/services', desktop: true },
   { name: 'Portfolio', href: '/#gallery' },
-  { name: 'Society AMC', href: '/amc' },
-  { name: 'Architects', href: '/designers' },
-  { name: 'Guides', href: '/blogs' },
+  { name: 'Society AMC', href: '/amc', desktop: true },
+  { name: 'Architects', href: '/designers', desktop: true },
   { name: 'About Us', href: '/about' },
-  { name: 'Contact Us', href: '/contact' },
+  { name: 'Contact Us', href: '/contact', desktop: true },
 ]
 
 export default function Header() {
@@ -38,10 +38,10 @@ export default function Header() {
                         : 'bg-black/20 backdrop-blur-md border-b border-white/10'
                       : 'bg-[#B2A08F] shadow-md py-4'}`}
       >
-        <div className="max-w-site mx-auto flex items-center justify-between">
-          
+        <div className="max-w-site mx-auto flex items-center justify-between gap-12">
+
           {/* Logo */}
-          <a href="/" className="flex items-center gap-4 group">
+          <a href="/" className="flex items-center gap-4 group shrink-0">
             <img 
               src="/rkelectricals-logo-cropped.png" 
               alt="R K Electricals" 
@@ -50,19 +50,19 @@ export default function Header() {
           </a>
 
           {/* Desktop Nav */}
-          <div className="hidden lg:flex items-center gap-8">
-            {NAV_LINKS.map(link => (
-              <a 
-                key={link.name} 
+          <div className="hidden lg:flex items-center gap-7 xl:gap-9">
+            {NAV_LINKS.filter(link => link.desktop).map(link => (
+              <a
+                key={link.name}
                 href={link.href}
-                className="text-[10px] font-bold uppercase tracking-[0.2em] transition-all duration-500 text-white/80 hover:text-white"
+                className="whitespace-nowrap text-[10px] font-bold uppercase tracking-[0.2em] transition-all duration-500 text-white/80 hover:text-white"
               >
                 {link.name}
               </a>
             ))}
             <a 
               href="https://wa.me/919920249933?text=I%20need%20immediate%20electrical%20service.%0A%0A*Name:*%20%0A*Phone:*%20"
-              className="flex items-center justify-center bg-forest-900/60 backdrop-blur-md border border-white/20 text-white px-5 py-2.5 rounded-full font-bold uppercase tracking-[0.2em] text-[9px] hover:bg-forest-900/80 transition-colors shadow-lg hover:scale-105 duration-300"
+              className="ml-2 whitespace-nowrap flex items-center justify-center bg-forest-900/60 backdrop-blur-md border border-white/20 text-white px-5 py-2.5 rounded-full font-bold uppercase tracking-[0.2em] text-[9px] hover:bg-forest-900/80 transition-colors shadow-lg hover:scale-105 duration-300"
             >
               Immediate Service
             </a>

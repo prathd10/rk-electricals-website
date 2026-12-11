@@ -84,7 +84,10 @@ export default function Footer() {
             Cookie Settings
           </button>
         </div>
-        <p className="opacity-20">Website Developed by Synex AI</p>
+        <p className="opacity-20 hover:opacity-60 transition-opacity">
+          Website Developed by{' '}
+          <a href="https://www.synexai.in/" target="_blank" rel="noopener" className="underline underline-offset-2">Synex AI</a>
+        </p>
       </div>
     </footer>
   )

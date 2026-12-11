@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { BookOpen, Search, Clock, Tag, ArrowRight, ShieldCheck, PhoneCall } from 'lucide-react'
-import { BLOG_POSTS } from '../data/blogData'
+import { BLOG_POSTS, absoluteImage } from '../data/blogData'
 import SEOHead from '../components/common/SEOHead'
 import { useReveal } from '../hooks/useInView'
 
@@ -40,7 +40,7 @@ export default function BlogsPage() {
         "name": post.author
       },
       "url": `https://rkelectricals.online/blogs/${post.slug}`,
-      "image": post.coverImage
+      "image": absoluteImage(post.coverImage)
     }))
   }
 

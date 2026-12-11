@@ -56,20 +56,23 @@ export default function Contact() {
 
           <div className="space-y-12 reveal d-300">
             {/* Phone */}
-            <div className="flex gap-8 group">
-              <div className="text-forest-800 opacity-30 group-hover:opacity-100 transition-opacity"><Phone size={24} strokeWidth={1.5} /></div>
+            <div className="flex items-start gap-5 md:gap-8 group">
+              <div className="shrink-0 mt-6 text-forest-800 opacity-30 group-hover:opacity-100 transition-opacity"><Phone size={24} strokeWidth={1.5} /></div>
               <div>
                 <div className="text-[10px] font-bold uppercase tracking-widest text-forest-600 mb-2">Call Us</div>
                 <div className="text-xl font-serif text-forest-800">
                   <a href="tel:+918779979519" className="hover:text-forest-600 transition-colors">+91 87799 79519</a>
                 </div>
-                <div className="text-sm font-sans text-forest-600 mt-1">Kirit Sheth (Primary) · 022 2833 7226 (Landline)</div>
+                <div className="text-sm font-sans text-forest-600 mt-1">Kirit Sheth</div>
+                <div className="text-sm font-sans text-forest-600 mt-1">
+                  Landline: <a href="tel:+912228337226" className="hover:text-forest-800 transition-colors">022 2833 7226</a>
+                </div>
               </div>
             </div>
 
             {/* WhatsApp */}
-            <div className="flex gap-8 group">
-              <div className="text-forest-800 opacity-30 group-hover:opacity-100 transition-opacity"><WhatsAppIcon size={24} /></div>
+            <div className="flex items-start gap-5 md:gap-8 group">
+              <div className="shrink-0 mt-6 text-forest-800 opacity-30 group-hover:opacity-100 transition-opacity"><WhatsAppIcon size={24} /></div>
               <div>
                 <div className="text-[10px] font-bold uppercase tracking-widest text-forest-600 mb-2">WhatsApp</div>
                 <div className="text-xl font-serif text-forest-800">
@@ -79,19 +82,19 @@ export default function Contact() {
             </div>
 
             {/* Email */}
-            <div className="flex gap-8 group">
-              <div className="text-forest-800 opacity-30 group-hover:opacity-100 transition-opacity"><Mail size={24} strokeWidth={1.5} /></div>
+            <div className="flex items-start gap-5 md:gap-8 group">
+              <div className="shrink-0 mt-6 text-forest-800 opacity-30 group-hover:opacity-100 transition-opacity"><Mail size={24} strokeWidth={1.5} /></div>
               <div>
                 <div className="text-[10px] font-bold uppercase tracking-widest text-forest-600 mb-2">Email</div>
                 <div className="text-xl font-serif text-forest-800">
-                  <a href="mailto:support.rkelectricals@gmail.com" className="hover:text-forest-600 transition-colors">support.rkelectricals@gmail.com</a>
+                  <a href="mailto:support.rkelectricals@gmail.com" className="break-all hover:text-forest-600 transition-colors">support.rkelectricals@gmail.com</a>
                 </div>
               </div>
             </div>
 
             {/* Address */}
-            <div className="flex gap-8 group">
-              <div className="text-forest-800 opacity-30 group-hover:opacity-100 transition-opacity"><MapPin size={24} strokeWidth={1.5} /></div>
+            <div className="flex items-start gap-5 md:gap-8 group">
+              <div className="shrink-0 mt-6 text-forest-800 opacity-30 group-hover:opacity-100 transition-opacity"><MapPin size={24} strokeWidth={1.5} /></div>
               <div>
                 <div className="text-[10px] font-bold uppercase tracking-widest text-forest-600 mb-2">Our Shop</div>
                 <div className="text-xl font-serif text-forest-800 leading-snug">

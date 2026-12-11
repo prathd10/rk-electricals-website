@@ -23,9 +23,9 @@ export default function CookieBanner() {
       className="fixed bottom-4 left-4 right-4 sm:right-auto sm:max-w-sm z-[70] bg-forest-900 text-white rounded-2xl shadow-2xl border border-white/10 p-4"
     >
       <p className="text-xs leading-relaxed text-white/85">
-        We use basic analytics to improve this site.{' '}
+        This website uses cookies and similar technologies to enhance your browsing experience. You can accept or decline their use.{' '}
         <Link to="/privacy-policy" className="underline underline-offset-2 text-white hover:text-pastelBrown-300">
-          Learn more
+          Cookie Policy
         </Link>
       </p>
       <div className="mt-3 flex gap-2">
