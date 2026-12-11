@@ -14,6 +14,22 @@ export const EVENT_LABELS = {
   form_submit: 'Form enquiries',
 }
 
+// Supabase returns at most 1,000 rows per request, so read the table page by page
+const PAGE_SIZE = 1000
+async function selectAll(table, columns) {
+  const rows = []
+  for (let from = 0; ; from += PAGE_SIZE) {
+    const { data, error } = await supabase
+      .from(table)
+      .select(columns)
+      .order('id')
+      .range(from, from + PAGE_SIZE - 1)
+    if (error) return { data: null, error }
+    rows.push(...data)
+    if (data.length < PAGE_SIZE) return { data: rows, error: null }
+  }
+}
+
 function getVisitorId() {
   let visitorId = localStorage.getItem('rk_visitor_id')
   if (!visitorId) {
@@ -120,15 +136,13 @@ export function useAnalytics() {
         }
       }
 
-      const { data, error } = await supabase
-        .from(TABLE)
-        .select('visitor_id, path')
+      const { data, error } = await selectAll(TABLE, 'visitor_id, path')
 
       if (error) throw error
 
       // Lead actions. If the analytics_events table has not been created yet,
       // show the page-view stats anyway and flag it on the dashboard.
-      const events = await supabase.from(EVENTS_TABLE).select('event, path')
+      const events = await selectAll(EVENTS_TABLE, 'event, path')
       const eventRows = events.error ? [] : events.data
       const eventTotals = { call_click: 0, whatsapp_click: 0, form_submit: 0 }
       const leadPageCounts = {}

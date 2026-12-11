@@ -355,6 +355,12 @@ export default function BlogPostPage() {
           </div>
         </div>
 
+        {/* Safety disclaimer */}
+        <p className="mt-10 text-[11px] leading-relaxed text-forest-800/50 text-center max-w-xl mx-auto">
+          This guide is general information, not a substitute for an inspection by a licensed electrician. Do not attempt electrical work yourself. See our{' '}
+          <Link to="/terms" className="underline underline-offset-2 hover:text-forest-800">Terms of Use</Link>.
+        </p>
+
         {/* Back Link */}
         <div className="mt-12 text-center">
           <Link to="/blogs" className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-forest-800 hover:text-pastelBrown-600 transition-colors">

@@ -212,6 +212,12 @@
   </url>
 
   <url>
+    <loc>https://rkelectricals.online/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
     <loc>https://rkelectricals.online/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

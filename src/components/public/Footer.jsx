@@ -79,6 +79,7 @@ export default function Footer() {
         <p className="opacity-20">© {new Date().getFullYear()} R K Electricals. All Rights Reserved.</p>
         <div className="flex flex-wrap items-center gap-6">
           <a href="/privacy-policy" className="opacity-50 hover:opacity-100 transition-opacity">Privacy Policy</a>
+          <a href="/terms" className="opacity-50 hover:opacity-100 transition-opacity">Terms of Use</a>
           <button type="button" onClick={resetConsent} className="uppercase tracking-[0.2em] opacity-50 hover:opacity-100 transition-opacity">
             Cookie Settings
           </button>

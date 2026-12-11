@@ -19,6 +19,7 @@ import BlogsPage      from './pages/BlogsPage'
 import BlogPostPage   from './pages/BlogPostPage'
 import AreaPage       from './pages/AreaPage'
 import PrivacyPolicy  from './pages/PrivacyPolicy'
+import TermsOfUse     from './pages/TermsOfUse'
 import { AREAS }      from './data/areaData'
 
 // Routes are shared by the browser app and the build-time prerender
@@ -36,6 +37,7 @@ export function AppRoutes() {
           <Route path="/blogs/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms" element={<TermsOfUse />} />
           {AREAS.map(a => (
             <Route key={a.slug} path={`/${a.slug}`} element={<AreaPage area={a} />} />
           ))}
