@@ -260,7 +260,7 @@ export default function BlogPostPage() {
               R K Electricals has provided uninterrupted electrical contracting, society AMC services, and precision concealed wiring across Mumbai since 1994. Authorized for major residential, commercial, and builder infrastructure projects.
             </p>
             <div className="flex flex-wrap gap-4 text-[11px] font-bold uppercase tracking-wider text-forest-800">
-              <a href="tel:+919779979519" className="hover:text-pastelBrown-600 flex items-center gap-1.5">
+              <a href="tel:+918779979519" className="hover:text-pastelBrown-600 flex items-center gap-1.5">
                 <Phone size={12} /> Call Direct
               </a>
               <span>•</span>

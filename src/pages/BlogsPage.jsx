@@ -199,10 +199,10 @@ export default function BlogsPage() {
 
           <div className="flex flex-wrap gap-4 justify-center">
             <a 
-              href="tel:+919779979519"
+              href="tel:+918779979519"
               className="inline-flex items-center gap-2 bg-pastelBrown-500 hover:bg-pastelBrown-400 text-forest-950 font-bold uppercase tracking-widest text-[11px] px-8 py-4 rounded-xl transition-all shadow-lg"
             >
-              <PhoneCall size={16} /> Call +91 97799 79519
+              <PhoneCall size={16} /> Call +91 87799 79519
             </a>
             <a 
               href="/contact"

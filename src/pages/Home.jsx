@@ -18,7 +18,7 @@ export default function Home() {
     "image": "https://rkelectricals.online/logo.png",
     "@id": "https://rkelectricals.online/#organization",
     "url": "https://rkelectricals.online",
-    "telephone": "+919779979519",
+    "telephone": "+918779979519",
     "priceRange": "₹₹",
     "hasMap": "https://www.google.com/maps/search/?api=1&query=R+K+Electricals&query_place_id=ChIJrfSciiWx5zsR2Ktjso6Q7D0",
     "address": {

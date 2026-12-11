@@ -70,7 +70,7 @@ export default function ContactPage() {
                   <Phone size={12} /> Call Us
                 </h4>
                 <p className="font-serif text-xl text-forest-800">
-                  <a href="tel:+919779979519" className="hover:text-forest-600 transition-colors">+91 97799 79519</a>
+                  <a href="tel:+918779979519" className="hover:text-forest-600 transition-colors">+91 87799 79519</a>
                 </p>
                 <p className="text-sm text-forest-800/60">022 2833 7226 (Shop Landline)</p>
               </div>

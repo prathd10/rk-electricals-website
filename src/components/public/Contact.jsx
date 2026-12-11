@@ -60,7 +60,7 @@ export default function Contact() {
               <div>
                 <div className="text-[10px] font-bold uppercase tracking-widest text-forest-600 mb-2">Call Us</div>
                 <div className="text-xl font-serif text-forest-800">
-                  <a href="tel:+919779979519" className="hover:text-forest-600 transition-colors">+91 97799 79519</a>
+                  <a href="tel:+918779979519" className="hover:text-forest-600 transition-colors">+91 87799 79519</a>
                 </div>
                 <div className="text-sm font-sans text-forest-600 mt-1">Kirit Sheth (Primary) · 022 2833 7226 (Landline)</div>
               </div>

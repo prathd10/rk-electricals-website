@@ -1,5 +1,215 @@
 export const BLOG_POSTS = [
   {
+    id: 'electric-shock-from-tap-appliance-causes-mumbai',
+    slug: 'electric-shock-from-tap-appliance-causes-mumbai',
+    title: 'Getting a Shock From a Tap, Fridge or Washing Machine? Causes and What to Do',
+    metaTitle: 'Shock From Tap or Appliance at Home? | R K Electricals',
+    metaDescription: 'A tingle from a tap, fridge or washing machine means current is leaking. Learn the common causes, what to do immediately and how earthing and RCCBs protect you.',
+    category: 'Safety & Audits',
+    publishDate: 'December 11, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Even a mild tingle from a bathroom tap or the body of an appliance is a sign of current leakage. Here is what usually causes it, what to do straight away, and how to make your flat safe.',
+    coverImage: 'https://rkelectricals.online/images/work-1.jpg',
+    keywords: [
+      'getting shock from tap at home',
+      'shock from washing machine body',
+      'fridge giving electric shock',
+      'earth leakage problem flat Mumbai',
+      'electrician for shock problem Borivali'
+    ],
+    keyTakeaways: [
+      'A tingle from a tap or appliance body is never normal. It means current is leaking where it should not.',
+      'The most common causes are a faulty geyser, missing or weak earthing, and damaged wiring.',
+      'A working 30mA RCCB should switch off the supply when leakage is dangerous. Press its test button every month.',
+      'Do not rely on a tester screwdriver to decide whether something is safe. Have it checked properly.'
+    ],
+    content: [
+      {
+        heading: 'A Tingle Is a Warning, Not a Nuisance',
+        text: 'Many families live with a "slight current" from a bathroom tap or the metal body of a washing machine for months. A mild tingle means current is already flowing through a path where it should not. The same fault can become much more dangerous when your skin is wet, when you are barefoot on a damp floor, or when the leakage gets worse. It should be treated as a safety problem straight away.'
+      },
+      {
+        heading: 'What to Do Right Now',
+        text: 'Stop touching the tap or appliance. If you can do so safely, switch off and unplug the appliance, or switch off its circuit at the distribution board. If you are not sure which appliance is causing the problem, switch off the main supply. Keep children away from the area, and do not keep testing it with your hand. Call an electrician to find the cause before you switch the circuit back on.'
+      },
+      {
+        heading: 'Common Causes in Mumbai Flats',
+        text: 'If the tingle comes from a bathroom tap or shower, the geyser is the most likely source. Its heating element can develop a fault, especially when the water is hard, and leak current into the water and pipes. A washing machine, fridge or water purifier that gives a shock usually has an internal fault, and the earth connection is either missing or not working. Damaged wiring touching a metal box or fitting, damp walls from seepage, and socket points with no earth wire are other frequent causes.'
+      },
+      {
+        heading: 'How Earthing and an RCCB Protect You',
+        text: 'Earthing gives leaking current a safe path to the ground, so that the metal body of an appliance does not become live. An RCCB watches for current leaking out of the circuit and switches off the supply within a fraction of a second when the leakage crosses its rating. Homes are usually protected by a 30mA RCCB. If you are getting shocks and your RCCB is not tripping, the RCCB may be faulty, bypassed or missing, or the earthing may need attention.'
+      },
+      {
+        heading: 'What an Electrician Will Check',
+        text: 'An electrician will test the earthing at the affected sockets and appliances, measure leakage with proper instruments, and isolate one circuit at a time to find the source. They will check the geyser element and its earth connection, look for damaged wiring or moisture in the boards, and test that the RCCB trips correctly. The fix may be as simple as an earth wire, or it may need a new heating element, a board repair or an earthing pit upgrade.'
+      },
+      {
+        heading: 'Keeping It From Coming Back',
+        text: 'Press the test button on your RCCB once a month to check that it trips. Use three-pin plugs with a proper earth for all metal-bodied appliances, and avoid adapters that skip the earth pin. Get the geyser serviced regularly. If your building is old or the flat has never had its earthing tested, ask for an earthing check during your next electrical maintenance.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Why do I get a shock from the bathroom tap?',
+        answer: 'The most common cause is current leaking from a faulty geyser element into the water and pipes, especially when the geyser\'s earthing is weak or missing. Switch off the geyser and have it and the earthing checked.'
+      },
+      {
+        question: 'Is a mild shock from a washing machine dangerous?',
+        answer: 'Yes. It means the appliance is leaking current and the earth connection is not doing its job. The shock can become much more serious if you touch it with wet hands. Unplug it and have the appliance and socket earthing checked.'
+      },
+      {
+        question: 'Why did my RCCB not trip when I got a shock?',
+        answer: 'The RCCB may be faulty, bypassed, wrongly connected or missing on that circuit, or the leakage may be below its trip level. Press the test button to check it, and ask an electrician to test the RCCB and earthing.'
+      },
+      {
+        question: 'Do you fix shock and earthing problems in Borivali?',
+        answer: 'Yes. We test earthing, fit and test RCCBs, and trace leakage faults in Borivali, Kandivali, Dahisar and Malad.'
+      }
+    ]
+  },
+  {
+    id: 'distribution-board-upgrade-old-fuse-box-mumbai',
+    slug: 'distribution-board-upgrade-old-fuse-box-mumbai',
+    title: 'Old Fuse Box to Modern Distribution Board: When and Why to Upgrade',
+    metaTitle: 'Distribution Board Upgrade in Mumbai Flats | R K Electricals',
+    metaDescription: 'Still using rewireable fuses or a board without an RCCB? Learn the signs your flat needs a distribution board upgrade and what a modern board includes.',
+    category: 'Residential Wiring',
+    publishDate: 'December 11, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'The distribution board is the control centre of your flat\'s electrical system. If yours still has old fuses, no RCCB or no space left, here is why an upgrade is one of the most useful safety improvements you can make.',
+    coverImage: 'https://rkelectricals.online/images/hero_electric.png',
+    keywords: [
+      'distribution board upgrade Mumbai',
+      'replace fuse box with MCB',
+      'DB box change for flat',
+      'MCB RCCB distribution board installation',
+      'electrician DB upgrade Borivali'
+    ],
+    keyTakeaways: [
+      'Rewireable fuses, a missing RCCB, burn marks or no spare slots are all signs the board needs an upgrade.',
+      'A modern board has a main isolator, an RCCB for shock protection and a separate MCB for each circuit.',
+      'Separating circuits means one fault no longer switches off the whole flat.',
+      'A board upgrade can usually be done in a day without rewiring the whole flat, if the wiring is in good condition.'
+    ],
+    content: [
+      {
+        heading: 'What the Distribution Board Does',
+        text: 'Every circuit in your flat, from bedroom lights to the kitchen sockets and the AC, starts at the distribution board. Its job is to switch off a circuit when something goes wrong, such as an overload, a short circuit or current leaking through a person. Many Mumbai flats still have boards installed decades ago, when a typical home had a few lights, fans and a fridge. Those boards were never designed for today\'s ACs, geysers and kitchen appliances.'
+      },
+      {
+        heading: 'Signs Your Board Needs an Upgrade',
+        text: 'The clearest sign is a board that still has porcelain rewireable fuses, where someone replaces a melted fuse wire after a fault. Other signs include no RCCB, one main switch controlling the whole flat, burn marks or a burning smell, a wooden or broken enclosure, loose and tangled wires, and no spare slots for new circuits. If you are adding an AC, an induction cooktop or an EV charger, the board often needs to be upgraded first.'
+      },
+      {
+        heading: 'What a Modern Board Includes',
+        text: 'A modern distribution board has a main isolator or MCB to switch off the whole flat, an RCCB, usually rated at 30mA, to protect against electric shock, and separate MCBs for lights, sockets, the kitchen, each AC and the geyser. Many homes also add a surge protection device and a voltage protector. Each MCB is matched to the wire it protects, and every circuit is clearly labelled.'
+      },
+      {
+        heading: 'Why Separate Circuits Matter',
+        text: 'When everything runs through one or two fuses, a single faulty appliance can leave the whole flat in darkness, and it is hard to find the fault. With separate circuits, only the affected circuit switches off. The lights and fridge keep working while you find the problem. Separate circuits also make it possible to match the MCB rating to each wire, which is the basis of overload protection.'
+      },
+      {
+        heading: 'What the Upgrade Involves',
+        text: 'An electrician first checks the condition of the existing wiring and earthing, because a new board cannot make damaged wiring safe. The old board is removed, circuits are identified and separated where possible, and the new enclosure, isolator, RCCB and MCBs are fitted and labelled. Finally, each circuit is tested and the RCCB is checked to make sure it trips. In most flats with sound wiring, the power is off for only a few hours.'
+      },
+      {
+        heading: 'Single-Phase or Three-Phase?',
+        text: 'Most flats have a single-phase supply and need a single-phase board. Larger homes with several ACs may have a three-phase supply, which needs a three-phase board with the load spread evenly across the phases. Check your electricity bill or meter before planning the upgrade. If your load has grown, ask the electrician whether a load enhancement is also needed.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Is it safe to keep using rewireable fuses?',
+        answer: 'They are outdated and much less reliable than MCBs, especially when the fuse wire has been replaced with the wrong size. They also give no protection against electric shock. Upgrading to MCBs with an RCCB is strongly recommended.'
+      },
+      {
+        question: 'Do I need to rewire my whole flat to change the board?',
+        answer: 'Not always. If the existing wiring is copper, in good condition and correctly sized, the board can usually be upgraded on its own. An inspection will show whether any circuits also need rewiring.'
+      },
+      {
+        question: 'Why does my new RCCB keep tripping?',
+        answer: 'An RCCB often reveals faults that an old fuse board ignored, such as an appliance leaking current, a damp board or a neutral and earth mix-up. The fault should be found and repaired. The RCCB should never be bypassed.'
+      },
+      {
+        question: 'Do you upgrade distribution boards in Borivali and Kandivali?',
+        answer: 'Yes. We replace old fuse boards with modern MCB and RCCB distribution boards in Borivali, Kandivali, Dahisar and Malad, and test the wiring and earthing as part of the job.'
+      }
+    ]
+  },
+  {
+    id: 'led-lighting-retrofit-housing-society-common-areas',
+    slug: 'led-lighting-retrofit-housing-society-common-areas',
+    title: 'Cut Your Society\'s Common Electricity Bill: LED Retrofit for Staircases, Lobbies & Compounds',
+    metaTitle: 'Society Common Area LED Retrofit Mumbai | R K Electricals',
+    metaDescription: 'Common-area lights run for hours every day. Learn how LED fittings, timers and sensors can lower your Mumbai society\'s common electricity bill safely.',
+    category: 'Society AMC',
+    publishDate: 'December 11, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Staircase, lobby, parking and compound lights are often the biggest item on a society\'s common electricity bill. Here is how to plan an LED retrofit with timers and sensors without compromising safety.',
+    coverImage: 'https://rkelectricals.online/images/work-2.jpg',
+    keywords: [
+      'society common area LED lighting',
+      'reduce society electricity bill Mumbai',
+      'staircase motion sensor lights society',
+      'compound light timer housing society',
+      'society lighting electrician Borivali'
+    ],
+    keyTakeaways: [
+      'Common-area lights often run for 12 hours or more every day, so efficient fittings make a real difference to the bill.',
+      'Replace old tube lights, CFLs and sodium lamps with good-quality LED fittings suited to each location.',
+      'Timers, photocells and motion sensors cut wasted hours, but staircases and exits must stay safely lit.',
+      'Fix wiring and earthing problems during the retrofit, not after.'
+    ],
+    content: [
+      {
+        heading: 'Where the Common Bill Goes',
+        text: 'Apart from lifts and water pumps, a large part of a society\'s common electricity bill is lighting. Staircases, lobbies, corridors, parking areas, the compound and the terrace are lit for long hours every day. Many buildings still use old tube lights, CFLs or sodium lamps, often switched on manually and left on well after sunrise. That makes lighting one of the easiest places for a society to save.'
+      },
+      {
+        heading: '1. Replace Old Fittings With LEDs',
+        text: 'LED fittings use much less power than tube lights, CFLs and sodium lamps for the same light, and they last much longer. Choose fittings for the place they will be used. Outdoor and parking fittings should be rated for dust and rain, and staircase fittings should be sturdy and tamper-resistant. Buy from reputable brands with a proper warranty, because cheap LED drivers are the most common point of failure.'
+      },
+      {
+        heading: '2. Switch Lights On and Off Automatically',
+        text: 'Compound, gate and terrace lights can be controlled by a timer or a photocell, so they turn on at dusk and off at dawn without depending on the watchman. Parking areas and long corridors can use motion sensors, or dim to a low level when nobody is around. These controls save hours of wasted lighting every day and make the system more reliable.'
+      },
+      {
+        heading: '3. Keep Staircases and Exits Safe',
+        text: 'Savings should never leave a staircase, lobby or exit route in darkness. Escape routes need reliable lighting, and emergency lights must keep working during a power cut. If you use sensors on staircases, keep a minimum level of light on and make sure the sensors cover every landing. Check the arrangement with your fire safety agency, especially if your building submits a Form B certificate.'
+      },
+      {
+        heading: '4. Fix the Wiring at the Same Time',
+        text: 'A lighting retrofit is a good time to deal with the common-area wiring problems that build up over the years, such as loose junction boxes, open joints, water-damaged fittings and lights connected to the wrong circuit. Have the wiring, earthing and lighting circuit breakers checked before the new fittings go up. Label the circuits in the common panel so that faults are easier to find later.'
+      },
+      {
+        heading: 'How to Plan the Project',
+        text: 'Start with a walk-through and list every common-area fitting, its wattage and how many hours it runs. This gives the committee a clear picture of where the power goes and makes it easier to compare quotes. Phase the work if needed, starting with the lights that run longest, such as the compound, parking and staircases. Track the common meter readings before and after to see the effect on the bill.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'How much can a society save by switching to LED lights?',
+        answer: 'It depends on how many old fittings you have, what they are and how long they run. Societies replacing tube lights, CFLs or sodium lamps that run all night usually see the clearest difference. A survey of the existing fittings will give a realistic estimate.'
+      },
+      {
+        question: 'Are motion sensor lights allowed on staircases?',
+        answer: 'They can be used, but staircases and exits must remain safely lit, including during power cuts. Keep a minimum light level on at all times, use reliable emergency lighting, and check the plan with your fire safety agency.'
+      },
+      {
+        question: 'Should the LED retrofit be part of our electrical AMC?',
+        answer: 'It can be planned alongside your AMC. The AMC team already knows your building\'s common panels and wiring, which makes it easier to plan the retrofit and maintain the new fittings afterwards.'
+      },
+      {
+        question: 'Does R K Electricals handle society lighting upgrades?',
+        answer: 'Yes. We plan and install common-area lighting, timers and sensors for housing societies in Borivali, Kandivali, Dahisar and Malad, along with the related wiring and panel work.'
+      }
+    ]
+  },
+  {
     id: 'sparking-switchboard-burning-smell-what-to-do',
     slug: 'sparking-switchboard-burning-smell-what-to-do',
     title: 'Sparking Switchboard or Burning Smell at Home? What to Do Right Now',

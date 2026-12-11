@@ -58,7 +58,7 @@ export default function Footer() {
             </li>
             <li>
               <span className="text-[9px] uppercase tracking-wider block opacity-40">Contact</span>
-              <a href="tel:+919779979519" className="hover:text-pastelBrown-400 transition-colors font-bold">+91 97799 79519</a>
+              <a href="tel:+918779979519" className="hover:text-pastelBrown-400 transition-colors font-bold">+91 87799 79519</a>
             </li>
             <li>
               <span className="text-[9px] uppercase tracking-wider block opacity-40">WhatsApp</span>

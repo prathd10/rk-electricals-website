@@ -26,7 +26,7 @@ export default function AreaPage({ area }) {
         '@id': `${SITE}/#organization`,
         name: 'R K Electricals',
         url: SITE,
-        telephone: '+919779979519',
+        telephone: '+918779979519',
         hasMap: MAPS_URL,
         address: {
           '@type': 'PostalAddress',
@@ -70,8 +70,8 @@ export default function AreaPage({ area }) {
           </h1>
           <p className="text-lg text-forest-800/60 mt-12 leading-relaxed max-w-3xl reveal d-200">{area.intro}</p>
           <div className="flex flex-wrap gap-4 mt-12 reveal d-300">
-            <a href="tel:+919779979519" className="inline-flex items-center gap-3 bg-forest-800 px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-white hover:bg-pastelBrown-500 transition-all duration-500">
-              <Phone size={14} /> Call +91 97799 79519
+            <a href="tel:+918779979519" className="inline-flex items-center gap-3 bg-forest-800 px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-white hover:bg-pastelBrown-500 transition-all duration-500">
+              <Phone size={14} /> Call +91 87799 79519
             </a>
             <a href="/contact" className="inline-flex items-center gap-3 border border-forest-800 px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-forest-800 hover:bg-forest-800 hover:text-white transition-all duration-500">
               Book a Visit

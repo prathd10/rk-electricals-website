@@ -24,8 +24,8 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  // White text on: homepage scrolled, all non-homepage pages (always solid tan bg)
-  // Dark text on: homepage unscrolled (glass over hero)
+  // Nav links and menu icon are always white.
+  // Logo is white everywhere except the unscrolled homepage (glass over hero).
   const isLightText = !isHomePage || isScrolled
 
   return (
@@ -55,8 +55,7 @@ export default function Header() {
               <a 
                 key={link.name} 
                 href={link.href}
-                className={`text-[10px] font-bold uppercase tracking-[0.2em] transition-all duration-500
-                ${isLightText ? 'text-white/80 hover:text-white' : 'text-forest-800/60 hover:text-forest-800'}`}
+                className="text-[10px] font-bold uppercase tracking-[0.2em] transition-all duration-500 text-white/80 hover:text-white"
               >
                 {link.name}
               </a>
@@ -75,9 +74,9 @@ export default function Header() {
             onClick={() => setIsOpen(!isOpen)}
           >
             {isOpen ? (
-              <X className={isLightText ? 'text-white' : 'text-forest-800'} size={24} />
+              <X className="text-white" size={24} />
             ) : (
-              <Menu className={isLightText ? 'text-white' : 'text-forest-800'} size={24} />
+              <Menu className="text-white" size={24} />
             )}
           </button>
 
