@@ -15,6 +15,7 @@ export const ROUTES = [
   '/about',
   '/contact',
   '/blogs',
+  '/privacy-policy',
   ...BLOG_POSTS.map(p => `/blogs/${p.slug}`),
   ...AREAS.map(a => `/${a.slug}`),
 ]

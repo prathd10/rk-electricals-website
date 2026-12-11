@@ -1,4 +1,5 @@
 import { AREAS } from '../../data/areaData'
+import { resetConsent } from '../../lib/consent'
 
 export default function Footer() {
   return (
@@ -74,9 +75,15 @@ export default function Footer() {
 
       </div>
 
-      <div className="max-w-site pad pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 md:gap-10 text-[10px] uppercase tracking-[0.2em] opacity-20">
-        <p>© {new Date().getFullYear()} R K Electricals. All Rights Reserved.</p>
-        <p>Website Developed by Synex AI</p>
+      <div className="max-w-site pad pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 md:gap-10 text-[10px] uppercase tracking-[0.2em]">
+        <p className="opacity-20">© {new Date().getFullYear()} R K Electricals. All Rights Reserved.</p>
+        <div className="flex flex-wrap items-center gap-6">
+          <a href="/privacy-policy" className="opacity-50 hover:opacity-100 transition-opacity">Privacy Policy</a>
+          <button type="button" onClick={resetConsent} className="uppercase tracking-[0.2em] opacity-50 hover:opacity-100 transition-opacity">
+            Cookie Settings
+          </button>
+        </div>
+        <p className="opacity-20">Website Developed by Synex AI</p>
       </div>
     </footer>
   )

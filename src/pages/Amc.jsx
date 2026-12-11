@@ -4,6 +4,7 @@ import { useReveal } from '../hooks/useInView'
 import { useCreateLead } from '../hooks/useLeads'
 import toast from 'react-hot-toast'
 import SEOHead from '../components/common/SEOHead'
+import FormPrivacyNote from '../components/public/FormPrivacyNote'
 
 export default function Amc() {
   const ref = useReveal()
@@ -203,6 +204,7 @@ export default function Amc() {
                   >
                     {createLead.isPending ? 'Submitting...' : 'Submit AMC Inquiry'} <ArrowRight size={16} />
                   </button>
+                  <FormPrivacyNote />
                 </form>
               </>
             )}

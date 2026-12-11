@@ -4,6 +4,7 @@ import { useReveal } from '../hooks/useInView'
 import { useCreateLead } from '../hooks/useLeads'
 import SEOHead from '../components/common/SEOHead'
 import toast from 'react-hot-toast'
+import FormPrivacyNote from '../components/public/FormPrivacyNote'
 
 export default function Designers() {
   const ref = useReveal()
@@ -147,6 +148,7 @@ export default function Designers() {
                   >
                     {createLead.isPending ? 'Sending request...' : 'Send Collaboration Request'} <ArrowRight size={16} />
                   </button>
+                  <FormPrivacyNote />
                 </form>
               </>
             )}

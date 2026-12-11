@@ -1,9 +1,9 @@
-import { Quote, Images, Inbox, Clock, AlertCircle, Eye, Users, TrendingUp, Globe } from 'lucide-react'
+import { Quote, Images, Inbox, Clock, AlertCircle, Eye, Users, TrendingUp, Globe, PhoneCall } from 'lucide-react'
 import StatsCard from '../../components/admin/StatsCard'
 import { useTestimonials } from '../../hooks/useTestimonials'
 import { useProjects }     from '../../hooks/useProjects'
 import { useLeads }        from '../../hooks/useLeads'
-import { useAnalytics }    from '../../hooks/useAnalytics'
+import { useAnalytics, EVENT_LABELS } from '../../hooks/useAnalytics'
 
 const STATUS_STYLE = {
   new:       'bg-blue-50 text-blue-700 border-blue-100',
@@ -197,17 +197,44 @@ export default function Dashboard() {
             </div>
           </div>
           
-          {/* Right side: Security context or analytics summary */}
-          <div className="admin-card bg-[#faf8f5] flex flex-col justify-between p-6">
-            <div className="space-y-3">
-              <h3 className="font-serif text-lg text-forest-800">Traffic Summary</h3>
+          {/* Right side: lead actions (calls, WhatsApp, forms) and the pages they came from */}
+          <div className="admin-card bg-[#faf8f5] flex flex-col p-6 space-y-5">
+            <h3 className="font-serif text-lg text-forest-800 flex items-center gap-2.5">
+              <PhoneCall size={18} className="text-forest-600" />
+              Lead Actions
+            </h3>
+            {aLoading ? (
+              <div className="text-forest-800/40 text-sm font-sans font-medium py-6 text-center animate-pulse">Loading...</div>
+            ) : !analytics.eventsReady ? (
               <p className="text-forest-800/60 text-xs leading-relaxed font-medium">
-                Views and visitor counts are tracked using lightweight local session storage. This data helps monitor website engagement and response rates for marketing optimization.
+                Lead tracking is not set up yet. Run <span className="font-mono">supabase/analytics-events.sql</span> in the Supabase SQL Editor to start counting calls, WhatsApp clicks and form enquiries.
               </p>
-            </div>
-            <div className="pt-6 border-t border-forest-800/5 mt-6 text-[10px] font-sans font-bold text-forest-800/40 uppercase tracking-widest">
-              Realtime Tracking active
-            </div>
+            ) : (
+              <>
+                <div className="space-y-2">
+                  {Object.entries(EVENT_LABELS).map(([key, label]) => (
+                    <div key={key} className="flex items-center justify-between text-xs font-sans font-bold text-forest-800/70">
+                      <span>{label}</span>
+                      <span className="text-forest-800 text-sm">{analytics.eventTotals?.[key] ?? 0}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="pt-4 border-t border-forest-800/5 space-y-2">
+                  <div className="text-[10px] font-sans font-bold text-forest-800/40 uppercase tracking-widest">Top pages for leads</div>
+                  {(analytics.leadPages || []).length === 0 ? (
+                    <div className="text-forest-800/40 text-xs font-medium">No lead actions yet.</div>
+                  ) : analytics.leadPages.slice(0, 5).map(p => (
+                    <div key={p.path} className="flex items-center justify-between gap-3 text-[11px] font-sans font-bold text-forest-800/70">
+                      <span className="font-mono truncate">{p.path}</span>
+                      <span>{p.count}</span>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
+            <p className="text-forest-800/40 text-[10px] leading-relaxed font-medium mt-auto">
+              Counts only visitors who accepted analytics in the cookie banner.
+            </p>
           </div>
         </div>
       </div>

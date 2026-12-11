@@ -4,6 +4,7 @@ import { ClipboardCheck, Building2, Paintbrush, ShoppingBag, ArrowRight, Send, C
 import { useCreateLead } from '../hooks/useLeads'
 import SEOHead from '../components/common/SEOHead'
 import toast from 'react-hot-toast'
+import FormPrivacyNote from '../components/public/FormPrivacyNote'
 
 const SERVICES = [
   {
@@ -174,6 +175,7 @@ export default function ServicesPage() {
                 >
                   {createLead.isPending ? 'Submitting...' : 'Request a Callback'} <Send size={14} />
                 </button>
+                <FormPrivacyNote />
               </form>
             </>
           )}

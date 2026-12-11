@@ -1,6 +1,7 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { supabase, isSupabaseConfigured } from '../lib/supabase'
 import toast from 'react-hot-toast'
+import { trackEvent } from './useAnalytics'
 
 const TABLE = 'leads'
 const RATE_KEY = 'rk_last_lead'
@@ -55,7 +56,10 @@ export function useCreateLead() {
         throw new Error(data.error || 'Could not submit your request. Please call or WhatsApp us.')
       }
     },
-    onSuccess: () => qc.invalidateQueries({ queryKey: [TABLE] }),
+    onSuccess: () => {
+      trackEvent('form_submit')
+      qc.invalidateQueries({ queryKey: [TABLE] })
+    },
     onError:   (err) => toast.error(err.message),
   })
 }

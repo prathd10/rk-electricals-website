@@ -5,6 +5,30 @@ import { BLOG_POSTS } from '../data/blogData'
 import SEOHead from '../components/common/SEOHead'
 import WhatsAppIcon from '../components/ui/WhatsAppIcon'
 
+// Call-to-action shown halfway through an article, matched to its category
+const MID_CTA = {
+  'Safety & Audits': {
+    heading: 'Seeing this problem at home right now?',
+    text: 'Switch off the circuit and call us. Our electricians handle sparking, shocks and tripping across Borivali and nearby areas.',
+  },
+  'Society AMC': {
+    heading: 'Managing electricals for your society?',
+    text: 'We maintain meter rooms, pump rooms, lift panels and common lighting for housing societies in Borivali, Kandivali, Dahisar and Malad.',
+  },
+  'Residential Wiring': {
+    heading: 'Want an electrician to check your flat?',
+    text: 'We inspect wiring, earthing and distribution boards, and give you a clear estimate before any work starts.',
+  },
+  'Design & Lighting': {
+    heading: 'Planning a renovation or lighting upgrade?',
+    text: 'Talk to our team before the carpenter starts, so the wiring fits your design the first time.',
+  },
+  default: {
+    heading: 'Need help with your electrical work?',
+    text: 'Talk directly to our electricians in Borivali West.',
+  },
+}
+
 export default function BlogPostPage() {
   const { slug } = useParams()
   const post = BLOG_POSTS.find(p => p.slug === slug)
@@ -23,7 +47,15 @@ export default function BlogPostPage() {
     )
   }
 
-  const relatedPosts = BLOG_POSTS.filter(p => p.id !== post.id).slice(0, 2)
+  // Same-category guides first, then the newest others to fill the gap
+  const others = BLOG_POSTS.filter(p => p.id !== post.id)
+  const relatedPosts = [
+    ...others.filter(p => p.category === post.category),
+    ...others.filter(p => p.category !== post.category),
+  ].slice(0, 2)
+
+  const cta = MID_CTA[post.category] || MID_CTA.default
+  const ctaAfter = Math.max(0, Math.floor(post.content.length / 2) - 1)
 
   const handleShare = () => {
     if (navigator.share) {
@@ -200,14 +232,38 @@ export default function BlogPostPage() {
         {/* Content Paragraphs & Subheadings */}
         <div className="space-y-10 text-forest-800/85 leading-relaxed font-sans text-base">
           {post.content.map((section, idx) => (
-            <section key={idx} className="space-y-4">
-              <h2 className="font-serif text-2xl md:text-3xl text-forest-800 mt-8 first:mt-0 leading-snug">
-                {section.heading}
-              </h2>
-              <p className="text-forest-800/80 text-base leading-relaxed">
-                {section.text}
-              </p>
-            </section>
+            <div key={idx} className="space-y-10">
+              <section className="space-y-4">
+                <h2 className="font-serif text-2xl md:text-3xl text-forest-800 mt-8 first:mt-0 leading-snug">
+                  {section.heading}
+                </h2>
+                <p className="text-forest-800/80 text-base leading-relaxed">
+                  {section.text}
+                </p>
+              </section>
+              {idx === ctaAfter && (
+                <aside className="rounded-2xl bg-forest-900 text-white p-6 sm:p-8 shadow-lg">
+                  <p className="font-serif text-xl sm:text-2xl mb-2">{cta.heading}</p>
+                  <p className="text-white/70 text-sm leading-relaxed mb-5">{cta.text}</p>
+                  <div className="flex flex-wrap gap-3">
+                    <a
+                      href="tel:+918779979519"
+                      className="inline-flex items-center gap-2 bg-white text-forest-900 font-bold uppercase tracking-wider text-[11px] px-5 py-3 rounded-xl hover:bg-white/90 transition-colors"
+                    >
+                      <Phone size={14} /> Call +91 87799 79519
+                    </a>
+                    <a
+                      href={`https://wa.me/919920249933?text=${encodeURIComponent(`Hi! I read your guide "${post.title}" and need help.`)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold uppercase tracking-wider text-[11px] px-5 py-3 rounded-xl transition-colors"
+                    >
+                      <WhatsAppIcon size={14} /> WhatsApp
+                    </a>
+                  </div>
+                </aside>
+              )}
+            </div>
           ))}
         </div>
 

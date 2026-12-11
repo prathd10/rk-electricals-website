@@ -4,6 +4,7 @@ import WhatsAppIcon from '../ui/WhatsAppIcon'
 import { useReveal } from '../../hooks/useInView'
 import { useCreateLead } from '../../hooks/useLeads'
 import toast from 'react-hot-toast'
+import FormPrivacyNote from './FormPrivacyNote'
 
 export default function Contact() {
   const ref = useReveal()
@@ -209,6 +210,7 @@ export default function Contact() {
                 {createLead.isPending ? 'Submitting...' : 'Submit Request'}
                 <Send size={16} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-all" />
               </button>
+              <FormPrivacyNote />
             </form>
           )}
         </div>

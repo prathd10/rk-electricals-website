@@ -19,6 +19,60 @@ export const AREAS = [
     ]
   },
   {
+    slug: 'electrician-borivali-east',
+    name: 'Borivali East',
+    metaTitle: 'Electrician in Borivali East | R K Electricals — Since 1994',
+    metaDescription: 'Electrician in Borivali East for Devipada, Magathane, Rajendra Nagar and Daulat Nagar. Wiring, repairs, earthing and society AMC from a local team. Call +91 87799 79519.',
+    keywords: 'electrician Borivali East, electrical contractor Borivali East, electrician Devipada, electrician Magathane, electrician Rajendra Nagar Borivali, society electrical AMC Borivali East',
+    localities: ['Devipada', 'Magathane', 'Rajendra Nagar', 'Daulat Nagar', 'Kajupada', 'Carter Road'],
+    intro: 'Borivali East is just across the station from our Borivali West shop, and it is one of the areas we work in most. From older societies around Daulat Nagar and Carter Road to newer towers near the Western Express Highway and Magathane, we look after flats, shops and housing societies across the east side of Borivali.',
+    localNote: {
+      heading: 'Repairs and Upgrades for Borivali East Flats',
+      text: 'Borivali East has a mix of older buildings and newly built towers, and each brings its own problems. Older flats often need a distribution board upgrade, earthing work or rewiring for today\'s ACs, while new flats need extra points, lighting and fitting work after possession. Tell us what you need and we will give you a clear estimate before starting.'
+    },
+    faqs: [
+      { question: 'Do you send electricians to Borivali East?', answer: 'Yes. Borivali East is one of our main service areas, including Devipada, Magathane, Rajendra Nagar, Daulat Nagar, Kajupada and Carter Road.' },
+      { question: 'Can you do electrical work in a newly possessed flat?', answer: 'Yes. We add points, fit lights and fans, install modular switches and check the distribution board and earthing so that the flat is ready to move into.' },
+      { question: 'Do you provide electrical AMC for societies in Borivali East?', answer: 'Yes. We maintain meter rooms, pump rooms, lift panels, common lighting and earthing pits for housing societies in Borivali East.' }
+    ]
+  },
+  {
+    slug: 'electrician-ic-colony-borivali',
+    name: 'IC Colony, Borivali',
+    metaTitle: 'Electrician in IC Colony, Borivali West | R K Electricals',
+    metaDescription: 'Local electrician for IC Colony, Mandapeshwar and Eksar in Borivali West. Rewiring for older homes, earthing, MCB and RCCB upgrades and society AMC. Call +91 87799 79519.',
+    keywords: 'electrician IC Colony, electrician IC Colony Borivali, electrical contractor IC Colony, electrician Mandapeshwar, electrician Eksar Borivali',
+    localities: ['IC Colony', 'Mandapeshwar', 'Eksar'],
+    intro: 'IC Colony is a short ride from our shop in Borivali West, and many of its families and housing societies have called us over the years. The area has a mix of older bungalows, cooperative housing societies and newer buildings, so the work ranges from a single faulty switch to rewiring a whole home.',
+    localNote: {
+      heading: 'Looking After Older Homes in IC Colony',
+      text: 'Many homes in IC Colony were wired decades ago, before ACs, geysers and induction cooktops became common. Signs such as frequent tripping, warm switches, old fuse boards or no RCCB mean the wiring needs attention. We inspect the wiring, earthing and distribution board and explain what needs fixing now and what can wait.'
+    },
+    faqs: [
+      { question: 'Do you serve IC Colony in Borivali West?', answer: 'Yes. IC Colony, Mandapeshwar and Eksar are close to our Borivali West shop and are part of our regular service area.' },
+      { question: 'Can you rewire an older bungalow or flat?', answer: 'Yes. We plan rewiring room by room where possible, upgrade the distribution board with MCBs and an RCCB, and test the earthing before handing over.' },
+      { question: 'Do you look after housing societies in IC Colony?', answer: 'Yes. We provide electrical AMC, pump room and meter room maintenance and safety checks for societies in IC Colony.' }
+    ]
+  },
+  {
+    slug: 'electrician-gorai-borivali',
+    name: 'Gorai, Borivali',
+    metaTitle: 'Electrician in Gorai, Borivali West | R K Electricals',
+    metaDescription: 'Electrician for Gorai 1, Gorai 2, Gorai Road and Chikuwadi in Borivali West. House wiring, repairs, earthing and housing society AMC. Call +91 87799 79519.',
+    keywords: 'electrician Gorai, electrician Gorai Borivali, electrician Gorai Road, electrician Chikuwadi, society electrical AMC Gorai',
+    localities: ['Gorai 1', 'Gorai 2', 'Gorai Road', 'Chikuwadi'],
+    intro: 'Gorai is one of the largest residential areas in Borivali West, with hundreds of housing societies around Gorai 1, Gorai 2, Gorai Road and Chikuwadi. Being nearby in Borivali West, we regularly work with families and society committees here on everything from repairs to complete rewiring.',
+    localNote: {
+      heading: 'Electrical Maintenance for Gorai Societies',
+      text: 'Gorai\'s many housing societies all depend on the same common equipment: water pumps, meter rooms, lift panels and compound lighting. Regular maintenance prevents pump failures, tripping and hot connections in the meter room. Our society AMC covers these areas with planned inspections and emergency support.'
+    },
+    faqs: [
+      { question: 'Do you send electricians to Gorai?', answer: 'Yes. We serve Gorai 1, Gorai 2, Gorai Road and Chikuwadi from our Borivali West base.' },
+      { question: 'Can you help our Gorai society with pump and meter room problems?', answer: 'Yes. We repair and maintain pump starters, protection relays, meter room panels and common lighting, and offer annual maintenance contracts for societies.' },
+      { question: 'Do you do flat rewiring in Gorai?', answer: 'Yes. We rewire flats, upgrade distribution boards and add points for ACs and kitchen appliances, with a written estimate before work starts.' }
+    ]
+  },
+  {
     slug: 'electrician-kandivali-west',
     name: 'Kandivali West',
     metaTitle: 'Electrician in Kandivali West | R K Electricals',
