@@ -1,5 +1,215 @@
 export const BLOG_POSTS = [
   {
+    id: 'new-flat-possession-electrical-checklist-mumbai',
+    slug: 'new-flat-possession-electrical-checklist-mumbai',
+    title: 'Taking Possession of a New Flat? Electrical Checklist Before You Sign the Handover',
+    metaTitle: 'New Flat Possession Electrical Checklist | R K Electricals',
+    metaDescription: 'Getting possession of a new flat in Mumbai? Check every point, the distribution board, earthing, AC points and meter before you sign the builder\'s handover.',
+    category: 'Residential Wiring',
+    publishDate: 'December 14, 2026',
+    readTime: '6 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'A new flat can still have dead sockets, missing earthing or an unlabelled distribution board. Check the electrical work at possession, while the builder is still responsible for fixing it.',
+    coverImage: '/images/hero_interior_bg.png',
+    keywords: [
+      'new flat possession checklist Mumbai',
+      'electrical inspection before possession',
+      'builder flat electrical defects',
+      'new flat electrician Borivali',
+      'snagging checklist electrical'
+    ],
+    keyTakeaways: [
+      'Test every switch, socket and light point before signing the possession letter.',
+      'The distribution board should have an RCCB, correctly rated MCBs and clear labels.',
+      'Check that sockets are earthed and that AC and kitchen points are on suitable circuits.',
+      'Report defects to the builder in writing. Under RERA, builders are generally responsible for defects reported within five years of possession.'
+    ],
+    content: [
+      {
+        heading: 'Why Check the Electrical Work at Possession',
+        text: 'New towers in Borivali and across Mumbai are built quickly, and electrical work is often finished by several different teams. Loose connections, reversed wiring, dead points and missing earth wires are common snags. Once you move in and the carpenter has fixed your wardrobes and kitchen, these problems become much harder and more expensive to correct. Possession is the best time to find them, while the builder is still responsible.'
+      },
+      {
+        heading: '1. Test Every Point',
+        text: 'Go room by room with a list and a simple plug-in socket tester. Switch every light and fan point on and off, and check that every socket has power. Note any switch that feels loose, any socket that is crooked or not fixed firmly, and any point shown on the layout that is missing. Do not forget the balcony, the utility area, the bathroom geyser point and the exhaust fan points.'
+      },
+      {
+        heading: '2. Open the Distribution Board',
+        text: 'The distribution board should have a main switch, an RCCB for shock protection and separate MCBs for lights, sockets, the kitchen, the geyser and each AC. Ask the builder\'s electrician to confirm the MCB ratings and to label every circuit. Press the RCCB test button to check that it trips. Loose wires, missing covers or an empty space where the RCCB should be all need to be fixed before handover.'
+      },
+      {
+        heading: '3. Earthing, AC and Kitchen Points',
+        text: 'Every socket should have a working earth. A plug-in tester will show missing earth or reversed wiring at a glance. AC points should be on their own circuits with sockets or isolators rated for the AC. Kitchen points for the chimney, fridge, microwave and water purifier should be where your kitchen drawings need them. If you plan an induction cooktop or an oven, confirm that a suitable circuit exists before your carpenter starts work.'
+      },
+      {
+        heading: '4. Meter, Load and Documents',
+        text: 'Check that the meter for your flat is installed, numbered correctly and working, and find out how to transfer the electricity connection to your name. Note the sanctioned load, because several ACs and kitchen appliances may need more than the builder applied for. Ask for the electrical layout drawing showing where conduits run in the walls. It will help you and every electrician who works in the flat later.'
+      },
+      {
+        heading: '5. Report Defects in Writing',
+        text: 'Make a written list of every electrical defect, with photos, and submit it to the builder before or at possession. Keep a copy with the date. Under the Real Estate (Regulation and Development) Act, builders are generally responsible for rectifying defects in workmanship and services that are reported within five years of possession. A clear, dated record makes it much easier to get them fixed.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Should I hire an electrician to check a new flat before possession?',
+        answer: 'It is worth it. A licensed electrician can test earthing, polarity and RCCB operation, check the distribution board and spot problems that are easy to miss, so you can include them in your list for the builder.'
+      },
+      {
+        question: 'What are common electrical defects in new flats?',
+        answer: 'Dead or loose sockets, reversed wiring, missing earth at points, unlabelled distribution boards, missing RCCBs, AC points on shared circuits and points that do not match the layout drawing.'
+      },
+      {
+        question: 'Who pays to fix electrical defects in a new flat?',
+        answer: 'Defects in the builder\'s work are generally the builder\'s responsibility, especially when reported in writing during the defect liability period. Changes or extra points you want for your own interior design are usually your cost.'
+      },
+      {
+        question: 'Do you inspect new flats in Borivali before possession?',
+        answer: 'Yes. We inspect new flats in Borivali, Kandivali, Dahisar and Malad and give you a clear list of electrical defects to share with your builder. We can also add points and fittings for your interiors afterwards.'
+      }
+    ]
+  },
+  {
+    id: 'electrical-safety-elderly-parents-home-mumbai',
+    slug: 'electrical-safety-elderly-parents-home-mumbai',
+    title: 'Electrical Safety Upgrades for Elderly Parents at Home',
+    metaTitle: 'Electrical Safety for Elderly Parents | R K Electricals',
+    metaDescription: 'Simple electrical upgrades that make a home safer for elderly parents: shock protection, night lighting, reachable switches and fewer loose cords.',
+    category: 'Safety & Audits',
+    publishDate: 'December 14, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Small electrical changes can prevent falls, shocks and burns for older family members. Here are the upgrades that make the biggest difference, most of which can be done in a day.',
+    coverImage: '/images/hero_inspiration.png',
+    keywords: [
+      'electrical safety for elderly at home',
+      'senior citizen home safety electrical',
+      'night light for elderly bedroom',
+      'RCCB for home safety Mumbai',
+      'home safety electrician Borivali'
+    ],
+    keyTakeaways: [
+      'An RCCB is the most important protection against electric shock in any home.',
+      'Good lighting on the path from bed to bathroom helps prevent falls at night.',
+      'Switches and sockets within easy reach reduce bending, stretching and climbing.',
+      'Remove loose extension cords and check the geyser, heater and iron for safe use.'
+    ],
+    content: [
+      {
+        heading: 'Why It Matters',
+        text: 'Many elderly parents in Mumbai live in flats that were wired decades ago. Slower reactions, weaker eyesight and reduced balance make an electric shock, a fall in the dark or a burn from a heater more dangerous for them. A few targeted electrical upgrades can make daily life safer and more comfortable without major renovation.'
+      },
+      {
+        heading: '1. Shock Protection First',
+        text: 'Make sure the distribution board has a working RCCB, usually rated at 30mA, so that the supply switches off quickly if current leaks through a person. Test it with its test button. Check that all sockets used for metal-bodied appliances, such as the geyser, iron, fridge and washing machine, are properly earthed. If your parents have ever felt a tingle from a tap or appliance, have it checked straight away.'
+      },
+      {
+        heading: '2. Light the Path at Night',
+        text: 'Most falls at home happen at night, on the way from the bed to the bathroom. Low-level night lights or motion-sensor lights along this path help a great deal, because they come on without anyone having to find a switch. Fit a bright, glare-free light in the bathroom, and make sure the bathroom switch is outside or right next to the door.'
+      },
+      {
+        heading: '3. Put Switches Within Reach',
+        text: 'Two-way switches let your parents turn the bedroom light on at the door and off from the bed. Illuminated switches are easier to find in the dark. Sockets for phone chargers, lamps and medical equipment such as a nebuliser or BP monitor should be at a comfortable height near the bed, so nobody has to bend down behind furniture.'
+      },
+      {
+        heading: '4. Remove Trip and Fire Hazards',
+        text: 'Extension cords running across the floor are a common cause of falls. Add sockets where they are needed instead. Replace switches and sockets that are loose, cracked or warm. Room heaters, irons and geysers should be plugged into properly rated 16A sockets, never into multi-plugs. An auto-off timer on the geyser removes the risk of it being left on for hours.'
+      },
+      {
+        heading: '5. Plan for Power Cuts and Emergencies',
+        text: 'A rechargeable emergency light in the bedroom and the passage means your parents are never left in complete darkness. If anyone at home uses medical equipment that needs power, an inverter or UPS for that circuit is worth considering. A simple wired or wireless call bell between the bedroom and the living area can help them call for help quickly.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'What is the most important electrical safety upgrade for elderly parents?',
+        answer: 'A working RCCB with proper earthing, because it protects against fatal electric shock. Good night lighting on the bed-to-bathroom path is the next most useful change, because it helps prevent falls.'
+      },
+      {
+        question: 'Are motion sensor lights useful for elderly people?',
+        answer: 'Yes. Motion-sensor night lights turn on automatically when someone gets out of bed or walks into the passage, so they do not have to search for a switch in the dark.'
+      },
+      {
+        question: 'Can these upgrades be done without breaking walls?',
+        answer: 'Most can. RCCB fitting, switch replacement, plug-in or surface-mounted night lights and wireless call bells need little or no wall work. Adding new sockets may need some chasing or neat surface conduit.'
+      },
+      {
+        question: 'Do you do home safety checks for senior citizens in Borivali?',
+        answer: 'Yes. We check earthing, RCCBs, switches and sockets, and suggest practical upgrades for elderly family members in Borivali, Kandivali, Dahisar and Malad.'
+      }
+    ]
+  },
+  {
+    id: 'living-room-bedroom-lighting-design-guide-mumbai',
+    slug: 'living-room-bedroom-lighting-design-guide-mumbai',
+    title: 'Living Room & Bedroom Lighting Design: Cove, Profile and Spot Lights Explained',
+    metaTitle: 'Cove & Profile Lighting Guide for Homes | R K Electricals',
+    metaDescription: 'Plan living room and bedroom lighting in layers: cove and profile lights, colour temperature, dimmers and the wiring to finish before the false ceiling.',
+    category: 'Design & Lighting',
+    publishDate: 'December 14, 2026',
+    readTime: '6 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Good home lighting is planned in layers, and most of the planning has to happen before the false ceiling goes up. Here is how cove, profile and spot lights work together, and the wiring details that matter.',
+    coverImage: '/images/hero_modern.png',
+    keywords: [
+      'cove lighting for living room',
+      'profile light installation Mumbai',
+      'bedroom lighting ideas wiring',
+      'false ceiling lighting electrician Borivali',
+      'LED lighting design home Mumbai'
+    ],
+    keyTakeaways: [
+      'Plan lighting in three layers: general, task and accent.',
+      'Cove and profile lights need accessible drivers and their own switching.',
+      'Warm white (about 2700K to 3000K) suits living rooms and bedrooms.',
+      'Decide switching, dimming and driver positions before the false ceiling is closed.'
+    ],
+    content: [
+      {
+        heading: 'Think in Layers',
+        text: 'A single bright ceiling light makes a room flat and harsh. Designers plan lighting in three layers. General lighting fills the room, task lighting helps you read or work, and accent lighting highlights walls, shelves or artwork. Each layer should be switched separately, so you can set the room for watching TV, reading or entertaining guests.'
+      },
+      {
+        heading: 'Cove Lighting',
+        text: 'Cove lighting uses LED strips hidden in a recess of the false ceiling, washing the ceiling with soft indirect light. It gives a calm glow but is not bright enough to be the only light in a room. Use good-quality strips with even light, and make sure the recess is deep enough to hide them from view. The LED driver must be placed where it can be reached through an access panel, because drivers are the part most likely to need replacement.'
+      },
+      {
+        heading: 'Profile Lights and Spot Lights',
+        text: 'Profile lights are LED strips set in slim aluminium channels in the ceiling or wall, creating clean lines of light. They work well in passages, around TV units and along wardrobes. Spot lights and adjustable downlights are best for highlighting artwork, shelves and textured walls. Keep downlights away from directly above where people sit, so they do not shine into anyone\'s eyes.'
+      },
+      {
+        heading: 'Colour Temperature and Quality',
+        text: 'Warm white, around 2700K to 3000K, feels relaxed and suits living rooms and bedrooms. Neutral white, around 4000K, is better for kitchens, study tables and work areas. Keep the colour temperature consistent within a room, because mixing warm and cool lights looks patchy. Choose LEDs with a high colour rendering index, ideally 90 or above, so skin tones, fabrics and wood finishes look natural.'
+      },
+      {
+        heading: 'Dimmers and Switching',
+        text: 'Dimmers make a big difference in living rooms and bedrooms, but the dimmer, the LED fitting and its driver must be compatible. A mismatched dimmer can cause flicker, buzzing or early failure. Plan two-way switching for bedroom lights so they can be controlled from the door and the bed. If you are considering smart lighting, decide on the system before the wiring is done, because some systems need a neutral wire at the switch.'
+      },
+      {
+        heading: 'Get the Wiring Right Before the Ceiling Closes',
+        text: 'Most lighting problems come from wiring decisions made in a hurry. Before the false ceiling is closed, mark every fitting, driver position and switch on the drawing, and make sure each lighting layer has its own wire back to the switchboard. Leave access panels for drivers and junction boxes. Test every circuit before the ceiling is finished, so that nobody has to cut it open later.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Is cove lighting enough to light a living room?',
+        answer: 'Usually not. Cove lighting gives soft indirect light and works best as one layer, together with downlights or a ceiling fitting for general lighting and lamps or spot lights for tasks and accents.'
+      },
+      {
+        question: 'Why do my LED cove lights flicker?',
+        answer: 'Common causes are a failing or undersized LED driver, a dimmer that is not compatible with the driver, loose connections or voltage drop on long strip runs. An electrician can check the driver rating and connections.'
+      },
+      {
+        question: 'Which colour temperature is best for a bedroom?',
+        answer: 'Warm white, around 2700K to 3000K, is the most comfortable for bedrooms. Use neutral white only for a study table or dressing area if you want clearer light there.'
+      },
+      {
+        question: 'Do you install cove and profile lighting in Borivali?',
+        answer: 'Yes. We plan and install cove lights, profile lights, spot lights and dimmers for homes in Borivali, Kandivali, Dahisar and Malad, and can work with your interior designer before the false ceiling is closed.'
+      }
+    ]
+  },
+  {
     id: 'electric-shock-from-tap-appliance-causes-mumbai',
     slug: 'electric-shock-from-tap-appliance-causes-mumbai',
     title: 'Getting a Shock From a Tap, Fridge or Washing Machine? Causes and What to Do',
