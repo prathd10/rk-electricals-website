@@ -1,5 +1,215 @@
 export const BLOG_POSTS = [
   {
+    id: 'ceiling-fan-slow-humming-wobbling-causes',
+    slug: 'ceiling-fan-slow-humming-wobbling-causes',
+    title: 'Ceiling Fan Running Slow, Humming or Wobbling? Causes and Fixes',
+    metaTitle: 'Ceiling Fan Slow or Humming? Causes & Fixes | R K Electricals',
+    metaDescription: 'Why your ceiling fan runs slow, hums or wobbles, and what fixes it: capacitor, regulator, bearings, balancing and when to switch to a BLDC fan.',
+    category: 'Residential Wiring',
+    publishDate: 'December 19, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'In Mumbai, fans run almost all day, so small problems show up quickly. Here is what usually makes a fan slow, noisy or shaky, which fixes are simple, and when replacing it makes more sense.',
+    coverImage: '/images/work-1.jpg',
+    keywords: [
+      'ceiling fan running slow reason',
+      'fan capacitor replacement Mumbai',
+      'ceiling fan humming noise',
+      'ceiling fan wobbling fix',
+      'fan repair electrician Borivali'
+    ],
+    keyTakeaways: [
+      'A weak capacitor is the most common reason a ceiling fan runs slowly.',
+      'Humming often comes from the regulator, especially older or incompatible ones.',
+      'Wobbling is usually caused by loose fittings or unbalanced blades, and loose fittings must be fixed promptly.',
+      'BLDC fans use far less power, but most should not be used with a conventional wall regulator.'
+    ],
+    content: [
+      {
+        heading: 'Fan Problems Are Common in Mumbai Homes',
+        text: 'Ceiling fans in Mumbai often run for 15 hours or more a day, almost all year round. Heat, dust and humidity wear out their parts faster than in many other cities. The good news is that most slow, noisy or shaky fans can be repaired quickly, and the cause is usually one of a few common faults.'
+      },
+      {
+        heading: 'Fan Running Slow',
+        text: 'If the fan takes a long time to pick up speed or runs slowly even at full speed, the capacitor is the first thing to check. This small component helps the motor start and run, and it weakens with age and heat. Replacing it with one of the correct rating, which is printed on the old capacitor, often restores full speed. Other causes are dust-heavy blades, worn bearings, a faulty regulator or low supply voltage.'
+      },
+      {
+        heading: 'Humming or Buzzing Noise',
+        text: 'A humming sound that changes with the speed setting usually comes from the regulator. Older resistor-type regulators get hot and noisy, and some cheap electronic regulators make fans buzz at lower speeds. Replacing the regulator with a good-quality one often solves the problem. A grinding or rattling noise is different: it points to worn bearings, loose blade screws or a loose canopy.'
+      },
+      {
+        heading: 'Wobbling Fans Need Attention',
+        text: 'A slight wobble is often caused by blades that are bent, unevenly fitted or carrying uneven dust. Cleaning the blades and tightening their screws fixes many cases, and a balancing kit can correct the rest. A fan that shakes noticeably or has a loose downrod, clamp or hook is a safety issue. The fan should be switched off until an electrician checks the hook, the downrod pin and the safety clip.'
+      },
+      {
+        heading: 'Repair or Replace?',
+        text: 'If the fan is old, its motor is noisy and it has already had the capacitor replaced, a new fan may be the better choice. BLDC fans use roughly half the power of conventional fans or less, run quietly and usually come with a remote. Most BLDC fans are designed to be connected without a regular wall regulator, so ask the electrician to wire them as the manufacturer recommends.'
+      },
+      {
+        heading: 'Safety When Working on a Fan',
+        text: 'Always switch off the fan\'s circuit at the distribution board, not just at the wall switch, before cleaning or opening it. Use a stable ladder and have someone hold it. If the fan sparks, smells of burning or trips the MCB, stop using it and have it checked. Replacing a fan or its hook involves working overhead with live wiring, so it is best left to an electrician.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Why is my ceiling fan slow even at full speed?',
+        answer: 'The most common reason is a weak capacitor. Worn bearings, dusty blades, a faulty regulator and low supply voltage can also slow a fan down.'
+      },
+      {
+        question: 'Can I use my old regulator with a BLDC fan?',
+        answer: 'Usually not. Most BLDC fans control speed through their own electronics and remote, and the manufacturer advises connecting them without a conventional wall regulator. Check the installation guide for your model.'
+      },
+      {
+        question: 'Is a wobbling ceiling fan dangerous?',
+        answer: 'A slight wobble is usually a balancing issue. Strong shaking, a loose downrod or a moving hook can be dangerous, so switch the fan off and have it checked.'
+      },
+      {
+        question: 'Do you repair and install ceiling fans in Borivali?',
+        answer: 'Yes. We repair fans, replace capacitors and regulators, and install new and BLDC fans in Borivali, Kandivali, Dahisar and Malad.'
+      }
+    ]
+  },
+  {
+    id: 'flickering-lights-causes-what-to-do-mumbai',
+    slug: 'flickering-lights-causes-what-to-do-mumbai',
+    title: 'Why Are My Lights Flickering? Causes and When to Worry',
+    metaTitle: 'Lights Flickering at Home? Causes & Fixes | R K Electricals',
+    metaDescription: 'Flickering in one light, one room or the whole flat each points to a different cause. Learn which ones are simple fixes and which need an electrician.',
+    category: 'Safety & Audits',
+    publishDate: 'December 19, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'A flickering light can be a failing LED or a warning of a loose connection. Where the flicker happens, and when, tells you a lot about the cause.',
+    coverImage: '/images/hero.jpg',
+    keywords: [
+      'lights flickering in house reason',
+      'LED light flickering problem',
+      'lights dim when AC starts',
+      'flickering lights loose neutral',
+      'electrician for flickering lights Borivali'
+    ],
+    keyTakeaways: [
+      'One flickering light is usually the lamp, its driver or the dimmer.',
+      'Flicker across one room often points to a loose connection at a switch or junction box.',
+      'Flicker across the whole flat, or bright and dim lights, can mean a loose neutral and needs urgent attention.',
+      'Lights that dim briefly when the AC starts can point to an overloaded or undersized circuit.'
+    ],
+    content: [
+      {
+        heading: 'Start With Where It Flickers',
+        text: 'The best clue to the cause is where the flicker happens. A single light, all the lights in one room, and every light in the flat point to different problems. When it happens matters too: all the time, only when a particular appliance switches on, or only at certain times of day. Note this before you call an electrician, because it saves time in finding the fault.'
+      },
+      {
+        heading: 'One Light Flickering',
+        text: 'If only one light flickers, the lamp or fitting itself is the most likely cause. LED lights have a small driver inside or beside them, and a failing driver is a common reason for flicker, especially in cheaper fittings. A loose bulb or a dimmer that is not compatible with the LED can also cause it. Try a different lamp first. If a new one also flickers, the problem is in the fitting, the switch or the wiring to that point.'
+      },
+      {
+        heading: 'Lights in One Room Flickering',
+        text: 'When several lights in one room flicker together, the cause is usually something they share, such as a loose connection at the switchboard, in a junction box or at the MCB for that circuit. Loose connections heat up over time and can damage the wiring around them. If you also notice a warm switch, a crackling sound or a burning smell, switch off that circuit and have it checked.'
+      },
+      {
+        heading: 'Lights Dim When an Appliance Starts',
+        text: 'A brief dip when an AC, geyser or motor switches on is common, because these appliances draw a lot of current as they start. If the dip is strong or happens often, the lights may share a circuit with a heavy appliance, or the wiring may be undersized or loose. Giving ACs and other large loads their own circuits usually solves this.'
+      },
+      {
+        heading: 'The Whole Flat Flickering: Act Quickly',
+        text: 'If lights across the whole flat flicker, or some lights become unusually bright while others go dim, the cause may be a loose or broken neutral at your distribution board, meter or the building\'s supply. This can send very high voltage to some circuits and damage appliances. Switch off sensitive appliances and the main switch if the problem continues, and call an electrician. If your neighbours have the same problem, the society\'s panel or the electricity distributor\'s supply may need checking.'
+      },
+      {
+        heading: 'What an Electrician Will Check',
+        text: 'An electrician will check the lamp and driver, tighten and inspect connections at the switches, junction boxes and distribution board, and measure the supply voltage. They will look for overloaded circuits and test whether the neutral connection is sound. Fixing a loose connection early is quick and inexpensive, while ignoring it can lead to burnt boards and damaged appliances.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Why does my LED light flicker?',
+        answer: 'The usual causes are a failing LED driver, an incompatible dimmer, a loose connection or a low-quality fitting. Try another lamp in the same point first. If it also flickers, the fitting or wiring needs checking.'
+      },
+      {
+        question: 'Is flickering lights dangerous?',
+        answer: 'One flickering lamp usually is not. Flicker in a whole room or the whole flat can mean a loose connection or neutral fault, which can overheat wiring or damage appliances, so it should be checked promptly.'
+      },
+      {
+        question: 'Why do my lights dim when the AC switches on?',
+        answer: 'ACs draw a high current when they start. Strong or frequent dimming suggests the lights share a circuit with the AC, or that the wiring or connections need attention.'
+      },
+      {
+        question: 'Do you fix flickering lights in Borivali?',
+        answer: 'Yes. We trace and fix flickering lights, loose connections and neutral faults in Borivali, Kandivali, Dahisar and Malad.'
+      }
+    ]
+  },
+  {
+    id: 'society-earthing-pit-maintenance-testing-mumbai',
+    slug: 'society-earthing-pit-maintenance-testing-mumbai',
+    title: 'Earthing Pit Maintenance for Housing Societies: Testing, Records and Common Problems',
+    metaTitle: 'Society Earthing Pit Maintenance & Testing | R K Electricals',
+    metaDescription: 'Earthing pits protect your society\'s meter room, pumps and lifts. Learn how they are tested, why values rise over time and what regular maintenance involves.',
+    category: 'Society AMC',
+    publishDate: 'December 19, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Every housing society relies on earthing pits that nobody sees. Here is what they protect, how they are tested, and the maintenance that keeps them working.',
+    coverImage: '/images/hero_bg_electric.png',
+    keywords: [
+      'earthing pit maintenance society',
+      'earth resistance testing Mumbai',
+      'chemical earthing for building',
+      'society earthing pit electrician Borivali',
+      'earthing test report housing society'
+    ],
+    keyTakeaways: [
+      'Earthing pits protect people and equipment in the meter room, pump room, lift room and common panels.',
+      'Earth resistance should be tested regularly with a proper earth resistance tester and recorded.',
+      'Resistance tends to rise in the dry months before the monsoon, so test then as well.',
+      'Corroded strips, loose connections and buried or broken pit covers are common problems.'
+    ],
+    content: [
+      {
+        heading: 'What Society Earthing Pits Protect',
+        text: 'A housing society usually has several earthing pits connected to the main panels, meter room, pump motors, lift machinery and, in taller buildings, the lightning protection system. When a fault occurs, the earthing gives the current a safe path into the ground so that protective devices can operate and metal parts do not stay live. If the earthing is weak, a fault in common equipment can become a shock risk for staff and residents.'
+      },
+      {
+        heading: 'Why Earthing Gets Weaker Over Time',
+        text: 'Earth resistance changes with the soil, moisture and the condition of the electrode. Conventional pipe and plate pits depend on moist soil, so their resistance rises in dry weather. Over the years, electrodes and earth strips corrode, connections loosen, and pits get covered by new paving or parking work. Chemical earthing needs less attention, but it still needs to be tested and its connections checked.'
+      },
+      {
+        heading: 'How Earthing Is Tested',
+        text: 'An electrician tests each pit with an earth resistance tester, which measures how easily current flows from the electrode into the ground. The pit should be tested separately from the rest of the system where possible, so that a good pit does not hide a poor one. The results should be compared with the values recommended for that installation in the relevant Indian standard or by the building\'s electrical consultant.'
+      },
+      {
+        heading: 'Keep a Simple Record',
+        text: 'Number every pit and mark it on a simple plan of the building. Record the date, the measured value and any work done each time the pits are tested. A record like this shows whether a pit is getting worse, makes the next inspection quicker and is useful for safety audits. Testing in the dry months before the monsoon shows the worst-case values of the year.'
+      },
+      {
+        heading: 'Common Problems and Fixes',
+        text: 'The most frequent problems are corroded or broken earth strips, loose bolts at the electrode or panel, pit covers that are missing or buried under paving, and pits filled with debris. Fixes range from cleaning and tightening connections to replacing strips, adding moisture-retaining material or installing a new chemical earthing pit beside a failing one. Any change should be followed by a new test.'
+      },
+      {
+        heading: 'Include Earthing in Your AMC',
+        text: 'Earthing is easy to forget because it is underground and causes no visible problems until something goes wrong. An electrical AMC for your society should include regular earth resistance testing, inspection of pit covers and connections, and a written record of the results. Combine it with checks of the meter room, pump panels and lift panels for a complete picture of the building\'s electrical safety.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'How often should society earthing pits be tested?',
+        answer: 'At least once a year, and ideally in the dry months before the monsoon, when resistance is usually at its highest. Test again after any repair or new construction near the pits.'
+      },
+      {
+        question: 'What is the difference between conventional and chemical earthing?',
+        answer: 'Conventional pipe or plate earthing relies on moist soil and may need watering, while chemical earthing uses compounds that hold moisture and need less maintenance. Both need regular testing and connection checks.'
+      },
+      {
+        question: 'Why has our earthing value increased?',
+        answer: 'Common causes are dry soil, corrosion of the electrode or strips, loose connections or damage during construction work. An electrician can test the pit separately and recommend repairs or a new pit.'
+      },
+      {
+        question: 'Does R K Electricals test earthing for societies in Borivali?',
+        answer: 'Yes. Earthing pit testing and maintenance is part of our housing society AMC in Borivali, Kandivali, Dahisar and Malad, with written records of each test.'
+      }
+    ]
+  },
+  {
     id: 'new-flat-possession-electrical-checklist-mumbai',
     slug: 'new-flat-possession-electrical-checklist-mumbai',
     title: 'Taking Possession of a New Flat? Electrical Checklist Before You Sign the Handover',
