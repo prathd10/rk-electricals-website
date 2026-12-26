@@ -1,5 +1,215 @@
 export const BLOG_POSTS = [
   {
+    id: 'rccb-keeps-tripping-causes-how-to-find-fault',
+    slug: 'rccb-keeps-tripping-causes-how-to-find-fault',
+    title: 'RCCB Keeps Tripping? Common Causes and How to Find the Fault Safely',
+    metaTitle: 'RCCB Keeps Tripping? Causes & Fixes | R K Electricals',
+    metaDescription: 'RCCB tripping again and again, at night or when the geyser is on? Learn what it means, how to find the faulty appliance safely and when to call an electrician.',
+    category: 'Safety & Audits',
+    publishDate: 'December 26, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'When the RCCB trips, the whole flat can go dark even though every MCB is still on. Here is what it is telling you, how to narrow down the cause, and why it should never be bypassed.',
+    coverImage: '/images/work-3.jpg',
+    keywords: [
+      'RCCB keeps tripping',
+      'RCCB tripping reason at home',
+      'RCCB trips when geyser is on',
+      'RCCB tripping at night',
+      'RCCB repair electrician Borivali'
+    ],
+    keyTakeaways: [
+      'An RCCB trips when current leaks out of the circuit, not because too many appliances are running.',
+      'Geysers, washing machines, outdoor lights and damp switchboards are common sources of leakage.',
+      'Unplugging appliances and adding them back one at a time often shows which one is at fault.',
+      'Never bypass or remove an RCCB to stop it tripping. It protects your family from electric shock.'
+    ],
+    content: [
+      {
+        heading: 'What a Tripping RCCB Is Telling You',
+        text: 'The RCCB is usually the wider switch in your distribution board, with a small test button on it. It compares the current going out with the current coming back. If some of it is missing, it is leaking somewhere it should not go, such as the metal body of an appliance, a damp wall or a person, and the RCCB cuts the supply. An MCB does a different job: it trips when a circuit is overloaded or short-circuited. That is why the RCCB can trip while every MCB stays on.'
+      },
+      {
+        heading: 'Common Causes in Mumbai Homes',
+        text: 'Appliances that heat water are the first suspects, because the heating element in a geyser or washing machine can crack and leak current into the water. Other frequent causes are moisture in balcony, bathroom or outdoor points, seepage near a concealed switchboard, old wiring with weak insulation, and a nail or screw that has damaged a cable in the wall. Wiring mistakes matter too. If the RCCB started tripping just after new points or a renovation, a neutral wire may have been connected to the wrong circuit.'
+      },
+      {
+        heading: 'How to Narrow Down the Cause',
+        text: 'Do this only if there is no burning smell, smoke, water or visible damage. Switch off and unplug the appliances in the flat, then switch off all the MCBs and turn the RCCB back on. Switch on the MCBs one at a time. If the RCCB trips with a particular MCB, the problem is on that circuit, so leave it off. If everything holds, plug the appliances back in one by one. The one that trips the RCCB should stay unplugged until it has been repaired. If the RCCB will not stay on even with every MCB off, stop there and call an electrician.'
+      },
+      {
+        heading: 'Why It Trips at Night or Only Sometimes',
+        text: 'Random trips are often linked to something that runs by itself, such as a fridge going through its defrost cycle, a geyser on a timer, a water pump or outdoor lights. Moisture can also build up overnight or during rain and dry out by the time anyone checks. In homes with many electronic devices, small normal leakages can add up and bring the RCCB close to its limit. Write down the time, the weather and what was running each time it trips. That record helps an electrician find the fault faster.'
+      },
+      {
+        heading: 'Never Bypass the RCCB',
+        text: 'It can be tempting to have the RCCB removed or replaced with a less sensitive one so that the lights stay on. The leakage would still be there, but nothing would switch off the supply if someone touched the faulty appliance. For homes, a 30mA RCCB is the usual choice for protection against shock. If one RCCB protects the entire flat and a single fault keeps cutting off everything, a better solution is to divide the circuits between two or more RCCBs.'
+      },
+      {
+        heading: 'What an Electrician Will Do',
+        text: 'An electrician will test the insulation of each circuit, measure the leakage and check the earthing. They will look for crossed or shared neutrals, moisture in switchboards and damaged cables, and test whether the RCCB itself trips at the correct level. RCCBs can wear out, but the device should be replaced only after testing shows it is faulty. Replacing it without finding the leakage usually brings the same problem back.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Why does my RCCB trip but not the MCB?',
+        answer: 'They detect different faults. The RCCB reacts to current leaking out of the circuit, while the MCB reacts to overload or short circuit. If only the RCCB trips, look for leakage from an appliance, moisture or damaged wiring.'
+      },
+      {
+        question: 'Why does the RCCB trip when I switch on the geyser?',
+        answer: 'The heating element or its wiring is probably leaking current. Switch off the geyser, do not use it, and have the element, wiring and earthing checked.'
+      },
+      {
+        question: 'Can I keep resetting the RCCB?',
+        answer: 'You can reset it once after unplugging the appliance you suspect. If it trips again, leave the affected circuit off and have the fault traced. Repeated resetting does not fix the leakage.'
+      },
+      {
+        question: 'Do you repair RCCB tripping problems in Borivali?',
+        answer: 'Yes. We trace leakage faults, test earthing and install or replace RCCBs in Borivali, Kandivali, Dahisar and Malad.'
+      }
+    ]
+  },
+  {
+    id: 'no-power-in-one-room-half-flat-what-to-check',
+    slug: 'no-power-in-one-room-half-flat-what-to-check',
+    title: 'No Power in One Room or Half the Flat? What to Check First',
+    metaTitle: 'No Power in One Room or Half the Flat? | R K Electricals',
+    metaDescription: 'Lights gone in one room while the rest of the flat works? Check these things first, and learn when to call an electrician, the society or your power supplier.',
+    category: 'Residential Wiring',
+    publishDate: 'December 26, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'If your neighbours have electricity and part of your flat does not, the fault is probably inside your home. A few simple checks can tell you what has failed and who to call.',
+    coverImage: '/images/hero_electric.png',
+    keywords: [
+      'no power in one room',
+      'half house no electricity',
+      'power gone in my flat only',
+      'sockets not working but lights work',
+      'emergency electrician Borivali'
+    ],
+    keyTakeaways: [
+      'First check whether the problem is in one room, your whole flat or the entire building.',
+      'A tripped MCB is the most common cause, and it does not always look fully off.',
+      'If no MCB has tripped, a loose connection or broken wire is likely and needs an electrician.',
+      'Call your electricity supplier for a problem before your meter, and an electrician for a problem inside your flat.'
+    ],
+    content: [
+      {
+        heading: 'Find Out How Far the Problem Goes',
+        text: 'Before you open the distribution board, work out what has stopped working. Check the lights, fans and sockets in each room, then look at the staircase lights or ask a neighbour. If only your flat is affected, the fault is usually in your own wiring, distribution board or meter connection. If the whole floor or building is dark, the problem is likely to be in the society\'s supply or the electricity supplier\'s network.'
+      },
+      {
+        heading: 'Check the Distribution Board',
+        text: 'Look for a switch that is down or sitting between on and off. A tripped MCB does not always drop fully, so it is easy to miss. Switch off or unplug the appliances on that circuit, push the MCB firmly to off and then switch it on again. If it trips straight away, leave it off, because there may be a short circuit. If your board has more than one RCCB, check those too, as each one may supply only part of the flat.'
+      },
+      {
+        heading: 'The MCB Is On but There Is Still No Power',
+        text: 'This usually means the current is being interrupted somewhere after the board. Common reasons are a loose terminal at the MCB, a burnt joint in a junction box, a damaged switchboard or a wire broken during drilling or carpentry. In many homes, one socket feeds the next, so a single loose connection can switch off several points. An electrician needs to test these with the supply isolated. Do not open switchboards or junction boxes to look for the fault yourself.'
+      },
+      {
+        heading: 'Lights Work but Sockets Do Not',
+        text: 'Lights and sockets are often on separate circuits, so one can fail while the other keeps working. Look for a tripped MCB marked for sockets or power points. If only one socket is dead, try an appliance that you know works before you assume the socket is at fault. Stop using a socket that feels warm, looks discoloured or smells burnt, and switch off its circuit.'
+      },
+      {
+        heading: 'Flats With a Three-Phase Supply',
+        text: 'Some larger flats have a three-phase connection, with different rooms or ACs on different phases. If one phase fails, part of the flat goes dark while the rest works normally. Neighbours may notice the same thing at the same time. Switch off the ACs and other motor-driven appliances until the supply is steady. If you see some lights unusually bright and others dim, switch off the main switch and get help, because this can be a neutral fault that damages appliances.'
+      },
+      {
+        heading: 'Who Should You Call?',
+        text: 'Call an electrician if only a room or a few points are affected, if an MCB will not stay on, or if there is heat, sparking or a burning smell. Tell your society office if the common areas are also dark. If the whole building or area has lost power, or your meter has no supply, contact your electricity supplier. Adani Electricity customers can call 19122. For any other supplier, use the helpline printed on your bill, and keep your consumer number ready.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Why is there no electricity in only one room?',
+        answer: 'The usual reasons are a tripped MCB for that circuit, a loose connection at the distribution board or a switchboard, or a damaged wire. If resetting the MCB once does not help, call an electrician.'
+      },
+      {
+        question: 'Why has my flat lost power when my neighbours have electricity?',
+        answer: 'Your main switch or RCCB may have tripped, or there may be a fault in the cable or connection between your meter and your flat. Check the board first. If nothing has tripped, have the supply at the meter and the board tested.'
+      },
+      {
+        question: 'Is it safe to reset an MCB that has tripped?',
+        answer: 'You can reset it once after unplugging the appliances on that circuit. If it trips again, or there is a burning smell or heat, leave it off and call an electrician.'
+      },
+      {
+        question: 'Do you handle partial power failures in Borivali?',
+        answer: 'Yes. We trace and repair tripped circuits, loose connections and broken wires in Borivali, Kandivali, Dahisar and Malad. Call or WhatsApp us to check how soon we can visit.'
+      }
+    ]
+  },
+  {
+    id: 'society-meter-room-safety-maintenance-mumbai',
+    slug: 'society-meter-room-safety-maintenance-mumbai',
+    title: 'Meter Room Safety for Housing Societies: Fire Risks, Upkeep and Who Is Responsible',
+    metaTitle: 'Society Meter Room Safety & Maintenance | R K Electricals',
+    metaDescription: 'A neglected meter room is a serious fire risk. See what Mumbai society committees should check every month, the warning signs and who is responsible for what.',
+    category: 'Society AMC',
+    publishDate: 'December 26, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Every flat\'s supply passes through the meter room, yet it is often used as a storeroom. Here is how a society committee can keep it safe, what to look for and how to divide the responsibility.',
+    coverImage: '/images/society_panel.png',
+    keywords: [
+      'society meter room safety',
+      'meter room fire prevention Mumbai',
+      'meter room maintenance housing society',
+      'who is responsible for meter room in society',
+      'society electrician Borivali'
+    ],
+    keyTakeaways: [
+      'Keep the meter room locked, dry, ventilated and free of stored items.',
+      'Heat, burning smells, humming and discoloured terminals are signs of a loose or overloaded connection.',
+      'The electricity supplier normally looks after its meters and incoming supply, while the society looks after the room and its common wiring.',
+      'Extra ACs and EV chargers increase the load, so check the capacity of the building\'s wiring before adding them.'
+    ],
+    content: [
+      {
+        heading: 'Why the Meter Room Deserves Attention',
+        text: 'The meter room holds the main supply, the meters and the cables that feed every flat, all in one small space. A fault here can cut off the whole building. A fire is even more serious, because the room is usually on the ground floor and smoke can rise through the staircase that residents need to escape. Most of the common risks, such as loose connections, damp and stored junk, can be found early with regular checks.'
+      },
+      {
+        heading: 'Keep the Room Clear, Dry and Locked',
+        text: 'The meter room should never be used to store paint, old furniture, cycles, cleaning supplies or festival decorations. Keep the space in front of the panels clear so that someone can reach the main switch quickly. Check for seepage from pipes, walls or the floor above, and make sure the ventilation openings are not blocked. Keep the room locked, but make sure the watchman and at least two committee members can open it at any hour.'
+      },
+      {
+        heading: 'Warning Signs to Act On',
+        text: 'Call an electrician promptly if you notice a burning smell, a buzzing or crackling sound, flickering in several flats, discoloured or melted insulation, rust, or missing panel covers. Rats are another common problem, because they chew cable insulation, so close gaps around cable entries. If you see smoke or sparks, keep everyone out, do not use water, and call the fire brigade on 101 or the emergency number 112. Ask the electricity supplier to disconnect the supply.'
+      },
+      {
+        heading: 'Who Is Responsible for What?',
+        text: 'As a general rule, the electricity supplier looks after its own incoming cable, cut-outs and meters, and nobody else should open or break the seal on them. The society is usually responsible for the room itself, the common panels and the common wiring. The wiring from a member\'s meter to the flat is often treated as the member\'s responsibility, but this can depend on the society\'s bye-laws. Confirm the exact dividing line with your supplier and record it, so that a repair is not delayed by a dispute.'
+      },
+      {
+        heading: 'Plan for Higher Loads',
+        text: 'Many buildings were wired when a flat had a few fans, lights and a fridge. Today the same cables may supply several ACs, geysers and induction cooktops, and residents are now asking for EV chargers. Ask members to inform the society before they increase their sanctioned load. Have an electrician check the main switch, busbars and rising cables before approving large additions, so that the common system is not overloaded.'
+      },
+      {
+        heading: 'A Simple Maintenance Routine',
+        text: 'Once a month, the manager or watchman can check for stored items, water, smells, unusual sounds and missing covers without touching any equipment. At least once a year, a licensed electrician should inspect the panels, tighten connections with the supply isolated, check the earthing and clean out dust. A thermal scan carried out while the building is under load can show hot connections that are not visible to the eye. Keep dated records and photos for your next safety audit.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Can a housing society store things in the meter room?',
+        answer: 'No. Stored items can catch fire, block access to the main switch and trap heat. Keep the room only for electrical equipment.'
+      },
+      {
+        question: 'Who is responsible for meter room maintenance in a society?',
+        answer: 'The society generally maintains the room, common panels and common wiring, while the electricity supplier looks after its meters and incoming supply. Confirm the exact division with your supplier and check your bye-laws.'
+      },
+      {
+        question: 'How often should a society meter room be inspected?',
+        answer: 'Do a quick visual check every month and have a licensed electrician inspect it at least once a year. Check it more often in older buildings, before and during the monsoon, and after any large increase in load.'
+      },
+      {
+        question: 'Does R K Electricals maintain society meter rooms in Borivali?',
+        answer: 'Yes. Meter room inspection and maintenance is part of our electrical AMC for housing societies in Borivali, Kandivali, Dahisar and Malad.'
+      }
+    ]
+  },
+  {
     id: 'ceiling-fan-slow-humming-wobbling-causes',
     slug: 'ceiling-fan-slow-humming-wobbling-causes',
     title: 'Ceiling Fan Running Slow, Humming or Wobbling? Causes and Fixes',
