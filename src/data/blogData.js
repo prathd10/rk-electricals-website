@@ -1,5 +1,215 @@
 export const BLOG_POSTS = [
   {
+    id: 'new-year-home-electrical-safety-checklist',
+    slug: 'new-year-home-electrical-safety-checklist',
+    title: 'New Year Home Electrical Checklist: 10 Things to Check in 2027',
+    metaTitle: 'Annual Home Electrical Safety Checklist | R K Electricals',
+    metaDescription: 'Start the year safely. A simple 10-point electrical checklist for Mumbai homes: RCCB test, distribution board, switches, earthing, geyser, AC and more.',
+    category: 'Safety & Audits',
+    publishDate: 'December 30, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Once a year, spend twenty minutes checking your home\'s electrical safety. These ten checks catch most problems early, and none of them need you to open a switchboard.',
+    coverImage: '/images/work-4.jpg',
+    keywords: [
+      'home electrical safety checklist',
+      'annual electrical check home Mumbai',
+      'electrical inspection checklist flat',
+      'RCCB test button monthly',
+      'home electrical audit Borivali'
+    ],
+    keyTakeaways: [
+      'Press the RCCB test button and make sure it trips.',
+      'Look and listen for warm, discoloured, buzzing or loose switches and sockets.',
+      'Remove permanent extension boards and adapters from heavy appliances.',
+      'Book a professional inspection if your wiring is more than 20 years old or has never been checked.'
+    ],
+    content: [
+      {
+        heading: 'Why an Annual Check Helps',
+        text: 'Most electrical problems give small warnings long before they become dangerous: a switch that gets warm, a socket that sparks now and then, an MCB that trips occasionally. Because they appear slowly, they are easy to ignore. A short yearly walk-through, at the start of the year, is a simple habit that catches many of them early. None of these checks require you to open a switchboard or touch wiring.'
+      },
+      {
+        heading: 'Checks 1 to 3: The Distribution Board',
+        text: 'First, press the test button on your RCCB. It should switch off immediately. If it does not, have it checked, because it may not protect you from a shock. Second, look at the board with its cover closed for any burn marks, a burning smell or a buzzing sound. Third, check that every MCB is labelled. If nobody knows which MCB controls which room, ask an electrician to label them during the next visit.'
+      },
+      {
+        heading: 'Checks 4 to 6: Switches, Sockets and Cords',
+        text: 'Go room by room and feel switchboards after heavy use. They should never be warm. Look for cracked plates, loose sockets, brown marks around the pins and switches that crackle. Then look at extension boards and adapters. If an extension board has become permanent, or a heater, iron or geyser is running from one, plan for a proper socket instead. Replace any cord with cracked or taped insulation.'
+      },
+      {
+        heading: 'Checks 7 and 8: Geyser and AC',
+        text: 'Make sure the geyser is on its own properly rated socket or switch, that its earth is connected, and that nobody feels a tingle from the bathroom tap. If the geyser has not been serviced in a year or two, book it. For ACs, check that each one is on its own circuit, that the socket or isolator near it is not discoloured, and that the outdoor unit\'s cable is not damaged by sun or rain. Winter is a good time to get ACs serviced before summer.'
+      },
+      {
+        heading: 'Checks 9 and 10: Earthing and Wiring Age',
+        text: 'If anyone has felt a tingle from an appliance, or if your sockets have never been tested for earthing, ask an electrician to test them. Finally, think about how old your wiring is. If the flat has not been rewired in 20 years or more, or still has old fuses, aluminium wiring or no RCCB, a professional inspection is worth booking. It will tell you clearly what needs to be done now and what can wait.'
+      },
+      {
+        heading: 'Make It a Habit',
+        text: 'Press the RCCB test button once a month, and repeat this full checklist once a year. Keep a note of anything you find, and fix small problems before they grow. For housing societies, the same idea applies to the meter room, pump room and common areas, ideally under a regular electrical maintenance contract.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'How often should a home electrical inspection be done?',
+        answer: 'A quick self-check once a year is a good habit. A professional inspection is recommended every few years, and sooner for older flats, after renovation or whenever you notice warning signs.'
+      },
+      {
+        question: 'What does pressing the RCCB test button do?',
+        answer: 'It creates a small artificial leakage so you can check that the RCCB trips. If it does not switch off when you press the button, it needs to be checked or replaced.'
+      },
+      {
+        question: 'Is it safe to leave an extension board permanently plugged in?',
+        answer: 'Extension boards are meant for temporary use. If one has become permanent, especially for heavy appliances, it is safer to add a properly rated socket.'
+      },
+      {
+        question: 'Do you do home electrical inspections in Borivali?',
+        answer: 'Yes. We inspect homes in Borivali, Kandivali, Dahisar and Malad, test RCCBs and earthing, and give you a clear list of anything that needs attention.'
+      }
+    ]
+  },
+  {
+    id: 'how-to-choose-modular-switches-sockets',
+    slug: 'how-to-choose-modular-switches-sockets',
+    title: 'How to Choose Modular Switches and Sockets for Your Home',
+    metaTitle: 'How to Choose Modular Switches & Sockets | R K Electricals',
+    metaDescription: 'Choosing modular switches for a new flat or renovation? Learn about 6A vs 16A, ISI marks, materials, shutters, plates and how to plan each room\'s switchboard.',
+    category: 'Design & Lighting',
+    publishDate: 'December 30, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Switches and sockets are used every day for decades, so the right choice matters for both safety and looks. Here is what to look for, and how to plan the switchboards in each room.',
+    coverImage: '/images/work-2.jpg',
+    keywords: [
+      'how to choose modular switches',
+      'best modular switches for home India',
+      '6A vs 16A socket',
+      'modular switch shop Borivali',
+      'switchboard planning for flat'
+    ],
+    keyTakeaways: [
+      'Buy switches and sockets with a valid ISI mark from a reputable brand.',
+      'Use 6A for lights, fans and light appliances, and 16A for heavy appliances such as geysers and heaters.',
+      'Look for flame-retardant material, firm contacts and child-safe shutters on sockets.',
+      'Plan each switchboard around how the room will be used, not just the number of points.'
+    ],
+    content: [
+      {
+        heading: 'Why Switch Quality Matters',
+        text: 'A switch or socket may look simple, but it carries current every day for years. Poor-quality products have weak contacts that heat up, loosen and spark over time. That is one of the most common reasons for burnt switchboards. Good modular switches cost a little more but last much longer, feel better to use and are safer.'
+      },
+      {
+        heading: 'Check the ISI Mark and Brand',
+        text: 'Switches for homes in India are covered by IS 3854, and plugs and sockets by IS 1293. Look for the ISI mark on the product and its packaging, and buy from a trusted brand and shop. Very cheap products without proper markings may use thin metal parts and materials that melt or burn more easily.'
+      },
+      {
+        heading: '6A or 16A?',
+        text: 'Use 6A switches and sockets for lights, fans, chargers and light appliances such as TVs and laptops. Use 16A for heavy appliances, including geysers, room heaters, irons, washing machines, microwaves and kitchen appliances. ACs need a suitably rated switch or isolator on their own circuit. Never connect a heavy appliance to a 6A socket using an adapter, because the socket and its wiring are not designed for that load.'
+      },
+      {
+        heading: 'Materials and Features',
+        text: 'Choose switches made from flame-retardant polycarbonate with silver-alloy contacts, which resist heat and wear. Sockets with shutters stop children from pushing objects into them. Indicator switches are useful for geysers so you can see when they are on. For bathrooms and balconies, place switchboards away from water or use covers made for damp areas.'
+      },
+      {
+        heading: 'Plates, Finishes and Sizes',
+        text: 'Modular switches fit into plates of different module sizes, so one plate can hold switches, sockets, a fan regulator and USB charging points together. Plates come in white, black, metallic and wood finishes to match your interiors. Decide the finish with your interior designer early, and make sure the concealed boxes in the wall match the plate size you choose.'
+      },
+      {
+        heading: 'Plan Each Switchboard',
+        text: 'Think about how each room is used. Beside the bed, you may want a reading light switch, two-way control for the main light and sockets for chargers. In the living room, plan sockets for the TV, set-top box, router and sound system behind the TV unit. In the kitchen, keep 16A sockets for appliances above the counter. A little planning now avoids extension boards later.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'What is the difference between 6A and 16A switches?',
+        answer: '6A switches and sockets are for lights, fans and small appliances. 16A ones are built for heavier loads such as geysers, heaters, washing machines and kitchen appliances, and need correctly sized wiring behind them.'
+      },
+      {
+        question: 'Can I replace old switches with modular ones without rewiring?',
+        answer: 'Often yes, if the existing wiring is in good condition and the wall boxes can be adapted or replaced. An electrician will check the wiring and box sizes first.'
+      },
+      {
+        question: 'Are expensive modular switches worth it?',
+        answer: 'You do not need the most expensive range, but buying ISI-marked switches from a reputable brand is worth it. They have better contacts and materials, last longer and are less likely to heat up.'
+      },
+      {
+        question: 'Can I buy modular switches at your Borivali shop?',
+        answer: 'Yes. Our shop in Jairaj Nagar, Borivali West stocks modular switches, sockets and plates from trusted brands, and our electricians can install them for you.'
+      }
+    ]
+  },
+  {
+    id: 'rented-flat-electrical-safety-tenants-landlords',
+    slug: 'rented-flat-electrical-safety-tenants-landlords',
+    title: 'Electrical Safety in Rented Flats: A Guide for Tenants and Landlords in Mumbai',
+    metaTitle: 'Rented Flat Electrical Safety Guide | R K Electricals',
+    metaDescription: 'Renting or letting out a flat in Mumbai? What to check before moving in, who handles electrical repairs, and what landlords should check between tenants.',
+    category: 'Residential Wiring',
+    publishDate: 'December 30, 2026',
+    readTime: '5 min read',
+    author: 'R K Electricals Technical Team',
+    summary: 'Electrical problems in rented flats often fall between tenant and landlord. Here is what tenants should check before moving in, what landlords should check between tenants, and how to avoid disputes.',
+    coverImage: '/images/hero_interior_bg.png',
+    keywords: [
+      'rented flat electrical problems',
+      'tenant landlord electrical repairs Mumbai',
+      'check before renting flat Mumbai',
+      'landlord electrical inspection',
+      'rental flat electrician Borivali'
+    ],
+    keyTakeaways: [
+      'Tenants should test every point, the RCCB and the geyser before moving in.',
+      'Landlords should have the flat checked between tenants, not only when something breaks.',
+      'Agree in the leave and licence agreement who handles which electrical repairs.',
+      'Unsafe faults such as sparking, shocks or burning smells need attention immediately, whoever pays.'
+    ],
+    content: [
+      {
+        heading: 'Why Rented Flats Need Extra Care',
+        text: 'Many rented flats in Mumbai are older and have seen several tenants, each adding extension boards, appliances and quick fixes. Tenants may not know the flat\'s history, and landlords may not know how it has been used. Clear checks at the start and end of each tenancy avoid unsafe surprises and arguments about who should pay for repairs.'
+      },
+      {
+        heading: 'Tenants: Check Before You Move In',
+        text: 'Switch every light and fan on and off, and check that every socket works. Press the RCCB test button and confirm that it trips. If there is no RCCB, ask the landlord about adding one. Check that the geyser works and that nobody feels a tingle from the bathroom taps. Look for burn marks, loose sockets and taped wires. Take dated photos of anything damaged and share them with the landlord before moving in.'
+      },
+      {
+        heading: 'Tenants: Use the Flat Safely',
+        text: 'Check whether the flat\'s sanctioned load and wiring can handle the appliances you bring, especially extra ACs. Do not run heaters, irons or geysers from extension boards. Report problems such as tripping, sparking, warm switches or flickering lights to the landlord promptly. Small faults are cheaper to fix early, and a written report protects you if the problem gets worse.'
+      },
+      {
+        heading: 'Landlords: Check Between Tenants',
+        text: 'The time between tenants is the best time for an electrical check. Have an electrician test the RCCB and earthing, inspect the distribution board, tighten connections and replace damaged switches and sockets. Remove any unsafe additions a previous tenant may have made, such as loose wiring or permanent extension boards. A safe, well-maintained flat attracts better tenants and reduces emergency repair calls.'
+      },
+      {
+        heading: 'Agree on Responsibilities in Writing',
+        text: 'Most disputes happen because nobody agreed who handles what. The leave and licence agreement can state, for example, that the landlord handles wiring, the distribution board and fixed appliances such as the geyser, while the tenant handles bulbs and damage caused by their own use. The exact split is for both parties to agree, but writing it down avoids arguments later.'
+      },
+      {
+        heading: 'Safety Comes First',
+        text: 'Whatever the agreement says, some faults cannot wait. Sparking, burning smells, shocks from taps or appliances, and an RCCB that keeps tripping should be made safe immediately by switching off the affected circuit and calling an electrician. The question of who pays can be settled afterwards.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Who pays for electrical repairs in a rented flat?',
+        answer: 'It depends on what the leave and licence agreement says. Commonly, landlords handle wiring, the distribution board and fixed appliances, while tenants handle minor items and damage they cause. Agree on it in writing.'
+      },
+      {
+        question: 'What should I check before renting a flat?',
+        answer: 'Test every light, fan and socket, press the RCCB test button, check the geyser and taps for any tingle, and look for burn marks or loose fittings. Photograph and report any problems before moving in.'
+      },
+      {
+        question: 'Should landlords get the flat inspected between tenants?',
+        answer: 'Yes. It is the best time to test the RCCB and earthing, fix damaged points and remove unsafe changes before the next tenant moves in.'
+      },
+      {
+        question: 'Do you inspect rental flats in Borivali for landlords?',
+        answer: 'Yes. We inspect and repair rental flats between tenancies in Borivali, Kandivali, Dahisar and Malad, and can give landlords a written list of work done.'
+      }
+    ]
+  },
+  {
     id: 'rccb-keeps-tripping-causes-how-to-find-fault',
     slug: 'rccb-keeps-tripping-causes-how-to-find-fault',
     title: 'RCCB Keeps Tripping? Common Causes and How to Find the Fault Safely',
